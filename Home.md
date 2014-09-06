@@ -70,5 +70,10 @@
     * load(path, one_shape = false) -> Shape | Array[Shape]
     * save(Array[shape], path) -> nil
   * Offset
+    * loft(Array[wire], smooth = true, is_solod = false, is_ruled = true) -> Shape
+    * offset(shape, distance, tolerance = 1.0) -> Shape
+    * sweep_path(shape, edge/wire) -> Shape
+    * sweep_vec(shape, vec) -> Shape
   * Prim
   * Proj
+    * wire(wire, face, vec) -> Shape
