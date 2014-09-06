@@ -54,12 +54,21 @@
     * cut(shape1, shape2) -> Shape
     * fuse(shape1, shape2) -> Shape
   * BRepIO
+    * load(path) -> Shape
+    * save(shape, path) -> nil
   * Build
   * Feat
+    * splitEF(edge, face) -> Shape
   * Geom
   * GProp
+    * area(shape) -> Float
+    * cog(shape) -> Vec
+    * volume(shape) -> Float
   * Heal
+    * outerwire(shape) -> Shape
   * IGES
+    * load(path, one_shape = false) -> Shape | Array[Shape]
+    * save(Array[shape], path) -> nil
   * Offset
   * Prim
   * Proj
