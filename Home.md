@@ -13,6 +13,16 @@
     * to_a -> Array
     * reinit -> nil
   * Shape
+    * bndbox -> BndBox
+    * location -> (Vec)
+    * null? -> bool
+    * mirror!(op, norm) -> nil
+    * move!(Trans) -> nil
+    * to_s -> String
+    * translate!(Vec) -> nil
+    * rotate!(op, norm, angle) -> nil
+    * scale!(op, factor) -> nil
+    * shapetype -> Integer(to be ShapeType)
   * Trans
     * new -> Trans
     * multiply(Trans) -> nil
