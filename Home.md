@@ -10,7 +10,7 @@
     * init(Shape, ShapeType) -> nil
     * next -> nil
     * more -> bool
-    * to_a -> Array
+    * to_a -> Array[Shape]
     * reinit -> nil
   * Shape
     * bndbox -> BndBox
@@ -39,15 +39,20 @@
     * new(x, y, z) -> Vec
     * to_a -> Array
     * to_s -> String
-    * to_xyz -> Array
+    * to_xyz -> Array[x, y, z]
     * x -> Float
     * y -> Float
     * z -> Float
 
 * Module
   * Algo
+    * section(shape1, shape2) -> Shape
   * Base
+    * edge2pts(edge, deflect) -> Array[Vec]
   * Bool
+    * common(shape1, shape2) -> Shape
+    * cut(shape1, shape2) -> Shape
+    * fuse(shape1, shape2) -> Shape
   * BRepIO
   * Build
   * Feat
