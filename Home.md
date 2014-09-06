@@ -14,6 +14,7 @@
     * reinit -> nil
   * Shape
     * bndbox -> BndBox
+    * hashcode(upper) -> Integer
     * location -> (Vec)
     * null? -> bool
     * mirror!(op, norm) -> nil
