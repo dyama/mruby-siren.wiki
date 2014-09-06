@@ -60,6 +60,7 @@
   * Feat
     * splitEF(edge, face) -> Shape
   * Geom
+    * bs2bzsurf(shape) -> Shape
   * GProp
     * area(shape) -> Float
     * cog(shape) -> Vec
@@ -75,5 +76,17 @@
     * sweep_path(shape, edge/wire) -> Shape
     * sweep_vec(shape, vec) -> Shape
   * Prim
+    * box(size, pos = Vec[0, 0, 0]) -> Shape
+    * cone(pos, norm, r1, r2, height, angle) -> Shape
+    * cylinder(pos, norm, r, height, angle) -> Shape
+    * sphere(r, pos = Vec[0, 0, 0]) -> Shape
+    * torus(pos, norm, r1, r2, angle) -> Shape
+    * _halfspace_
+    * _oneaxis_
+    * _prism_
+    * _revol_
+    * _revolution_
+    * _sweep_
+    * _wedge_
   * Proj
     * wire(wire, face, vec) -> Shape
