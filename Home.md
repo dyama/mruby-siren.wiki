@@ -18,13 +18,18 @@
     * hashcode(upper) -> Integer
     * location -> (Vec)
     * null? -> bool
+    * mirror(op, norm) -> Shape
     * mirror!(op, norm) -> nil
+    * move(Trans) -> Shape
     * move!(Trans) -> nil
     * to_s -> String
+    * translate(Vec) -> Shape
     * translate!(Vec) -> nil
+    * rotate(op, norm, angle) -> Shape
     * rotate!(op, norm, angle) -> nil
     * partner?(shape) -> bool
     * same?(shape) -> bool
+    * scale(op, factor) -> Shape
     * scale!(op, factor) -> nil
     * shapetype -> Integer(to be ShapeType)
   * Trans - _gp_Trsf_
