@@ -1,8 +1,8 @@
 * Class
-  * BndBox
+  * BndBox - _Bnd_Box_
     * min -> Vec
     * max -> Vec
-  * Exp
+  * Exp - _TopExp_Explorer_
     * new(Shape, ShapeType) -> Exp
     * clear -> nil
     * current -> Shape
@@ -12,7 +12,7 @@
     * more -> bool
     * to_a -> Array[Shape]
     * reinit -> nil
-  * Shape
+  * Shape - _TopoDS_Shape_
     * bndbox -> BndBox
     * hashcode(upper) -> Integer
     * location -> (Vec)
@@ -24,7 +24,7 @@
     * rotate!(op, norm, angle) -> nil
     * scale!(op, factor) -> nil
     * shapetype -> Integer(to be ShapeType)
-  * Trans
+  * Trans - _gp_Trsf_
     * new -> Trans
     * multiply(Trans) -> nil
     * multiplied(Trans) -> Trans
@@ -36,7 +36,7 @@
     * set_transformation1(op, zv, xv) -> nil
     * set_transformation2(op1, zv1, xv1, op2, zv2, xv2) -> nil
     * set_translation(vector) -> nil
-  * Vec
+  * Vec - _gp_Vec_
     * new(x, y, z) -> Vec
     * to_a -> Array
     * to_s -> String
@@ -46,18 +46,18 @@
     * z -> Float
 
 * Module
-  * Algo
+  * Algo - _TKGeomAlgo_
     * section(shape1, shape2) -> Shape
-  * Base
+  * Base - _TKGeomBase_
     * edge2pts(edge, deflect) -> Array[Vec]
-  * Bool
+  * Bool - _TKBool_
     * common(shape1, shape2) -> Shape
     * cut(shape1, shape2) -> Shape
     * fuse(shape1, shape2) -> Shape
-  * BRepIO
+  * BRepIO - _TKBRep_ - _BRepTools_
     * load(path) -> Shape
     * save(shape, path) -> nil
-  * Build
+  * Build - _TKBRep_ - _BRep_ - _BRepBuilderAPI_
     * compound(Array[shape]) -> Shape
     * copy(shape) -> Shape
     * curve(Array[point], Array[Vec]) -> Shape
@@ -68,25 +68,25 @@
     * sewing(Array[face], tolerance = nil) -> Shape
     * solid(shell) -> Shape
     * vertex(x, y, z) -> Shape
-  * Feat
+  * Feat - _TKFeat_
     * splitEF(edge, face) -> Shape
-  * Geom
+  * Geom - _TKGeomBase_
     * bs2bzsurf(shape) -> Shape
-  * GProp
+  * GProp - _TKG2d_ - _GProp_
     * area(shape) -> Float
     * cog(shape) -> Vec
     * volume(shape) -> Float
-  * Heal
+  * Heal - _TKShHealing_
     * outerwire(shape) -> Shape
-  * IGES
+  * IGES - _TKIGES_
     * load(path, one_shape = false) -> Shape | Array[Shape]
     * save(Array[shape], path) -> nil
-  * Offset
+  * Offset - _TKOffset_
     * loft(Array[wire], smooth = true, is_solod = false, is_ruled = true) -> Shape
     * offset(shape, distance, tolerance = 1.0) -> Shape
     * sweep_path(shape, edge/wire) -> Shape
     * sweep_vec(shape, vec) -> Shape
-  * Prim
+  * Prim - _TKPrim_
     * box(size, pos = Vec[0, 0, 0]) -> Shape
     * cone(pos, norm, r1, r2, height, angle) -> Shape
     * cylinder(pos, norm, r, height, angle) -> Shape
@@ -99,5 +99,5 @@
     * _revolution_
     * _sweep_
     * _wedge_
-  * Proj
+  * Proj - _TKBool_
     * wire(wire, face, vec) -> Shape
