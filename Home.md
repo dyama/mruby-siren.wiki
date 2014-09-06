@@ -57,6 +57,16 @@
     * load(path) -> Shape
     * save(shape, path) -> nil
   * Build
+    * compound(Array[shape]) -> Shape
+    * copy(shape) -> Shape
+    * curve(Array[point], Array[Vec]) -> Shape
+    * line(sp, tp) -> Shape
+    * plane(pos, norm, vdir, umin, umax, vmin, vmax) -> Shape
+    * polygon(Array[point]) -> Shape
+    * polyline(Array[point]) -> Shape
+    * sewing(Array[face], tolerance = nil) -> Shape
+    * solid(shell) -> Shape
+    * vertex(x, y, z) -> Shape
   * Feat
     * splitEF(edge, face) -> Shape
   * Geom
