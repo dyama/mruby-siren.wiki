@@ -2,16 +2,6 @@
   * BndBox - _Bnd_Box_
     * min -> Vec
     * max -> Vec
-  * Exp - _TopExp_Explorer_
-    * new(Shape, ShapeType) -> Exp
-    * clear -> nil
-    * current -> Shape
-    * depth -> Integer
-    * init(Shape, ShapeType) -> nil
-    * next -> nil
-    * more -> bool
-    * to_a -> Array[Shape]
-    * reinit -> nil
   * Shape - _TopoDS_Shape_
     * bndbox -> BndBox
     * equal?(shape) -> bool
