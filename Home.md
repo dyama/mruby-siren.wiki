@@ -14,6 +14,7 @@
     * reinit -> nil
   * Shape - _TopoDS_Shape_
     * bndbox -> BndBox
+    * equal?(shape) -> bool
     * hashcode(upper) -> Integer
     * location -> (Vec)
     * null? -> bool
@@ -22,6 +23,8 @@
     * to_s -> String
     * translate!(Vec) -> nil
     * rotate!(op, norm, angle) -> nil
+    * partner?(shape) -> bool
+    * same?(shape) -> bool
     * scale!(op, factor) -> nil
     * shapetype -> Integer(to be ShapeType)
   * Trans - _gp_Trsf_
