@@ -25,16 +25,16 @@
     * shapetype -> Integer(to be ShapeType)
   * Trans - _gp_Trsf_
     * new -> Trans
-    * multiply(Trans) -> nil
-    * multiplied(Trans) -> Trans
+    * mirror!(op, norm) -> nil
+    * multiply!(Trans) -> nil
+    * multiply(Trans) -> Trans
+    * rotation!(op, norm, angle) -> nil
+    * scale!(op, factor) -> nil
     * scalef -> Float
-    * set_mirror(op, norm) -> nil
-    * set_rotation(op, norm, angle) -> nil
-    * set_scale(op, factor) -> nil
-    * set_scalef -> Float
-    * set_transformation1(op, zv, xv) -> nil
-    * set_transformation2(op1, zv1, xv1, op2, zv2, xv2) -> nil
-    * set_translation(vector) -> nil
+    * scalef! -> nil
+    * transformation1!(op, zv, xv) -> nil
+    * transformation2!(op1, zv1, xv1, op2, zv2, xv2) -> nil
+    * translation!(vector) -> nil
   * Vec - _gp_Vec_
     * new(x, y, z) -> Vec
     * to_a -> Array
