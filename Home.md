@@ -49,6 +49,7 @@
   * Algo - _TKGeomAlgo_
     * section(shape1, shape2) -> Shape
   * Base - _TKGeomBase_
+    * bs2bzsurf(shape) -> Shape
     * edge2pts(edge, deflect) -> Array[Vec]
   * Bool - _TKBool_
     * common(shape1, shape2) -> Shape
@@ -70,8 +71,6 @@
     * vertex(x, y, z) -> Shape
   * Feat - _TKFeat_
     * splitEF(edge, face) -> Shape
-  * Geom - _TKGeomBase_
-    * bs2bzsurf(shape) -> Shape
   * GProp - _TKG2d_ - _GProp_
     * area(shape) -> Float
     * cog(shape) -> Vec
