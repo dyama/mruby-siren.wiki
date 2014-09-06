@@ -15,6 +15,7 @@
   * Shape - _TopoDS_Shape_
     * bndbox -> BndBox
     * equal?(shape) -> bool
+    * explore(ShapeType){ |shape, depth| ... } -> self
     * hashcode(upper) -> Integer
     * location -> (Vec)
     * null? -> bool
