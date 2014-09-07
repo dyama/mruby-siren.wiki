@@ -54,6 +54,7 @@
     * common(shape1, shape2) -> Shape
     * cut(shape1, shape2) -> Shape
     * fuse(shape1, shape2) -> Shape
+    * projwire(wire, face, vec) -> Shape
   * BRepIO - _TKBRep_ - _BRepTools_
     * load(path) -> Shape
     * save(shape, path) -> nil
@@ -97,5 +98,3 @@
     * _revolution_
     * _sweep_
     * _wedge_
-  * Proj - _TKBool_
-    * wire(wire, face, vec) -> Shape
