@@ -43,7 +43,19 @@
     * x -> Float
     * y -> Float
     * z -> Float
-
+    * x=
+    * y=
+    * z=
+    * equal?(other, liner_tolerance, angular_tolerance) -> bool
+    * normal?(other, angular_tolerance) -> bool
+    * opposite?(other, angular_tolerance) -> bool
+    * parallel?(other, angular_tolerance) -> bool
+    * normalize -> Vec
+    * normalize! -> self
+    * reverse -> Vec
+    * reverse! -> self
+    * angle(other) -> Float
+    * magnitude, size, length -> Float
 * Module
   * Algo - _TKGeomAlgo_
     * section(shape1, shape2) -> Shape
