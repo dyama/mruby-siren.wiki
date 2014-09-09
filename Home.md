@@ -69,8 +69,10 @@
     * sewing(Array[face], tolerance = nil) -> Shape
     * solid(shell) -> Shape
     * vertex(x, y, z) -> Shape
+  * Curve
+    * endpts(edge) -> [[sp, tp], ...]
   * Feat - _TKFeat_
-    * splitEF(edge, face) -> Shape
+    * splitFxW(face, wire) -> Shape
   * GProp - _TKG2d_ - _GProp_
     * area(shape) -> Float
     * cog(shape) -> Vec
