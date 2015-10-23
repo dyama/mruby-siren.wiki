@@ -13,7 +13,7 @@ Shape クラスは siren 上で 3D 形状を表すためのクラスです。す
   - Open CASCADE の TopoDS_Shape のインスタンスが shape のものと同一であれば真を返します。
 
 * `explore(ShapeType, filter){ |shape, depth| ... } -> self`
-  - 内包する構成要素を ShapeType で指定したタイプに基づき取得します。depth は取得した shape が属する階層を表します。また、filter に ShapeType を指定すると、そのタイプに内包される要素を取得しません。
+  - 内包する構成要素を ShapeType で指定したタイプに基づき取得します。depth は取得した shape が属する階層を表します。また、filter に ShapeType を指定すると、そのタイプに内包される要素を取得しません。filter および depth は省略可能です。
   - 例:
 
 ```
