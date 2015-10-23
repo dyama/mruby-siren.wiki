@@ -15,10 +15,13 @@ Shape クラスは siren 上で 3D 形状を表すためのクラスです。す
 * `explore(ShapeType, filter){ |shape, depth| ... } -> self`
   - 内包する構成要素を ShapeType で指定したタイプに基づき取得します。depth は取得した shape が属する階層を表します。また、filter に ShapeType を指定すると、そのタイプに内包される要素を取得しません。
   - 例:
+
+```
     box = Prim::box [5, 2, 2]
     box.explore(ShapeType::FACE) do |face|
       p face
     end
+```
 
 * `hashcode(upper) -> Integer`
   - ハッシュコードを返します。戻り値は upper で指定された正の整数値以下の値になります。より具体的に述べると、OpenCASCADE の TopoDS_Shape::HashCode() の結果を返します。
