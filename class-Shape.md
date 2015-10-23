@@ -7,7 +7,7 @@ Shape クラスは siren 上で 3D 形状を表すためのクラスです。す
 ## インスタンスメソッド
 
 * `bndbox -> BndBox`
-  - バウンディングボックスを返します。
+  - この形状の [[BndBox|class-BndBox]] を返します。
 
 * `equal?(shape) -> bool`
   - Open CASCADE の TopoDS_Shape のインスタンスが shape のものと同一であれば真を返します。
