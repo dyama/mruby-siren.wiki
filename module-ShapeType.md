@@ -1,0 +1,1 @@
+[[ShapeType|module-ShapeType]] モジュールは、[[Shape|class-Shape]] オブジェクトの内部タイプを表す定数値を格納しているモジュールです。
