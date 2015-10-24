@@ -14,5 +14,6 @@
 
 ### モジュール
 
+* [[ShapeType モジュール|module-ShapeType]]
 * [[Build モジュール|module-Build]]
 * [[Prim モジュール|module-Prim]]
