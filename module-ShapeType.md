@@ -1,7 +1,9 @@
+## 要約
+
 [[ShapeType|module-ShapeType]] モジュールは、[[Shape|class-Shape]] オブジェクトの内部タイプを表す定数値を格納しているモジュールです。 Open CASCADE の [TopAbs_ShapeEnum](http://dev.opencascade.org/doc/refman/html/_top_abs___shape_enum_8hxx.html) 列挙子に対応しています。
 それぞれのタイプは独立した [[Shape|class-Shape]] オブジェクトとして存在することができるほか、あるタイプの構成要素として存在する場合もあります。例えば、有限の境界を持った FACE は、境界を表す1つ以上の WIRE を構成要素として保持しています。 Shape オブジェクトの構成要素にアクセスするためには、 Shape.explore メソッドを用います。
 
-## ShapeType の定数値一覧
+### ShapeType の定数値一覧
 
 |番号|定数値|名称|
 |----|----|----|
@@ -15,7 +17,7 @@
 |7|VERTEX|バーテックス|
 |8|SHAPE|シェイプ|
 
-## 各々のタイプのイメージ図
+### 各々のタイプのイメージ図
 
 ![](http://siren.xyz/res/shapetype.png)
 
