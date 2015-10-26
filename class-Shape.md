@@ -72,3 +72,24 @@ Shape クラスは siren 上で 3D 形状を表すためのクラスです。す
 
 * `section(shape1, shape2) -> Shape`
   - shape1 と shape2 の交点または交線を返します。
+
+* `volume -> float`
+  - 形状の容積を返します。
+
+* `cog -> XYZ`
+  - 形状の重心位置(Center Of Gravity)を返します。
+
+* `area -> float`
+  - 形状の表面積を返します。
+
+* `common(other) -> Shape | nil`
+  - other との AND 演算を行い、結果を返します。
+
+* `fuse(other) -> Shape | nil`
+  - other との OR 演算を行い、結果を返します。
+
+* `cut(other) -> Shape | nil`
+  - この形状に対し other で NOT 演算を行い、結果を返します。
+
+* `projwire(wire, dir) -> Shape`
+  - この形状に対し [[Shape|class-Shape]] 型の wire を [[Vec|class-Vec]] 型の dir 方向に射影したものを返します。
