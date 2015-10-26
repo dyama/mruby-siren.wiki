@@ -1,5 +1,7 @@
 [[ShapeType|module-ShapeType]] モジュールは、[[Shape|class-Shape]] オブジェクトの内部タイプを表す定数値を格納しているモジュールです。
 
+![](http://siren.xyz/res/shapetype.png)
+
 |番号|定数値|名称|
 |----|----|----|
 |0|COMPOUND|コンパウンド|
@@ -11,6 +13,8 @@
 |6|EDGE|エッジ|
 |7|VERTEX|バーテックス|
 |8|SHAPE|シェイプ|
+
+Open CASCADE の [TopAbs_ShapeEnum](http://dev.opencascade.org/doc/refman/html/_top_abs___shape_enum_8hxx.html) 列挙子に対応しています。
 
 ## 定数
 
@@ -40,5 +44,3 @@
 
 * `SHAPE -> Integer`
   - 0から7番までのいずれかのタイプを示すための概念的なタイプです。明示的にシェイプを作ったら、0から7番のいずれかになり、このタイプになることはありません。
-
-![](http://siren.xyz/res/shapetype.png)
