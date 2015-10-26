@@ -21,3 +21,49 @@
 * `-self -> Vec`
 * `self * float -> Vec`
 * `self / float -> Vec`
+* `inspect -> nil`
+  - .
+* `to_s -> nil`
+  - .
+* `x -> nil`
+  - .
+* `x= -> nil`
+  - .
+* `y -> nil`
+  - .
+* `y= -> nil`
+  - .
+* `z -> nil`
+  - .
+* `z= -> nil`
+  - .
+* `to_a -> nil`
+  - .
+* `to_ary -> nil`
+  - .
+* `to_xyz -> nil`
+  - .
+* `equal? -> nil`
+  - .
+* `normal? -> nil`
+  - .
+* `opposite? -> nil`
+  - .
+* `parallel? -> nil`
+  - .
+* `normalize -> nil`
+  - .
+* `normalize! -> nil`
+  - .
+* `reverse -> nil`
+  - .
+* `reverse! -> nil`
+  - .
+* `angle -> nil`
+  - .
+* `magnitude -> nil`
+  - .
+* `size -> nil`
+  - .
+* `length -> nil`
+  - .
