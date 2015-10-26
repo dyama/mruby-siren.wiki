@@ -1,6 +1,6 @@
 ## 要約
 
-Build モジュールは、 [[Shape|class-Shape]] オブジェクトを生成するためのメソッド群が用意されています。 Open CASCADE における BRepBuilderAPI パッケージに相当します。
+Build モジュールは、 [[Shape|class-Shape]] オブジェクトを生成するためのメソッド群が用意されています。 Open CASCADE における [BRepBuilderAPI](http://dev.opencascade.org/doc/refman/html/package_brepbuilderapi.html) パッケージに相当します。
 
 ## モジュール関数
 
