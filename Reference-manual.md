@@ -19,6 +19,7 @@
 * [[GeomCurveType モジュール|module-GeomCurveType]]
 * [[Heal モジュール|module-Heal]]
 * [[IGES モジュール|module-IGES]]
+* [[Offset モジュール|module-Offset]]
 * [[Prim モジュール|module-Prim]]
 * [[STEP モジュール|module-STEP]]
 * [[STL モジュール|module-STL]]
