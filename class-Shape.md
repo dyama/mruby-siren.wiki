@@ -33,13 +33,13 @@ Shape クラスは siren 上で 3D 形状を表すためのクラスです。す
 * `mirror(op, norm) -> Shape`
   - 鏡面移動した形状を返します。非破壊的なメソッドです。op は鏡面の原点位置、norm は鏡面の法線ベクトルを示します。
 
-* `mirror!(op, norm) -> nil`
+* `mirror!(op, norm) -> self`
   - 鏡面移動します。破壊的なメソッドです。op は鏡面の原点位置、norm は鏡面の法線ベクトルを示します。
 
 * `move(Trans) -> Shape`
   - [[Trans|class-Trans]] オブジェクトにより変形した形状を返します。非破壊的なメソッドです。内部では行列演算が行われます。変形は、平行移動、回転移動、鏡面移動、拡大縮小の要素が含まれます。
 
-* `move!(Trans) -> nil`
+* `move!(Trans) -> self`
   - [[Trans|class-Trans]] オブジェクトにより変形します。破壊的なメソッドです。内部では行列演算が行われます。変形は、平行移動、回転移動、鏡面移動、拡大縮小の要素が含まれます。
 
 * `to_s -> String`
@@ -48,13 +48,13 @@ Shape クラスは siren 上で 3D 形状を表すためのクラスです。す
 * `translate(Vec) -> Shape`
   - 平行移動した形状を返します。非破壊的なメソッドです。Vec には移動の方向と大きさを指定します。
 
-* `translate!(Vec) -> nil`
+* `translate!(Vec) -> self`
   - 平行移動します。破壊的なメソッドです。[[Vec|class-Vec]] には移動の方向と大きさを指定します。
 
 * `rotate(op, norm, angle) -> Shape`
   - 回転移動した形状を返します。非破壊的なメソッドです。op には回転面の原点、norm には回転面の法線ベクトル、angle には回転角度（ラジアン値）を指定します。
 
-* `rotate!(op, norm, angle) -> nil`
+* `rotate!(op, norm, angle) -> self`
   - 回転移動します。破壊的なメソッドです。op には回転面の原点、norm には回転面の法線ベクトル、angle には回転角度（ラジアン値）を指定します。
 
 * `partner?(shape) -> bool`
@@ -64,7 +64,7 @@ Shape クラスは siren 上で 3D 形状を表すためのクラスです。す
 * `scale(op, factor) -> Shape`
   - 拡大縮小した形状を返します。非破壊的なメソッドです。op には拡大縮小の原点、factor には倍率を指定します。
 
-* `scale!(op, factor) -> nil`
+* `scale!(op, factor) -> self`
   - 拡大縮小します。破壊的なメソッドです。op には拡大縮小の原点、factor には倍率を指定します。
 
 * `shapetype -> Integer`
