@@ -46,7 +46,7 @@
 * `normal -> Vec`
   - 正規化したベクトルを返します。
 
-* `normal! -> nil`
+* `normal! -> self`
   - ベクトルを正規化します。破壊的メソッドです。
 
 * `opposite?(Vec, anguler_tol) -> bool`
@@ -58,7 +58,7 @@
 * `reverse -> Vec`
   - 反転ベクトルを返します。
 
-* `reverse! -> nil`
+* `reverse! -> self`
   - 反転します。破壊的メソッドです。
 
 * `angle(Vec) -> float`
