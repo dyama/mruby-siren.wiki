@@ -26,27 +26,23 @@
 * `whole! -> nil`
   - X, Y, Z 軸方向の大きさそれぞれを無限大に設定します。破壊的メソッドです。
 
-* `gap -> float`
-* `gap = float`
+* `gap -> float`, `gap = float`
   - ギャップを取得・設定します。
 
-* `openxmin? -> bool`
-* `openymin? -> bool`
-* `openzmin? -> bool`
-* `openxmax? -> bool`
-* `openymax? -> bool`
-* `openzmax? -> bool`
+* `openxmin? -> bool`, `openymin? -> bool`, `openzmin? -> bool`, `openxmax? -> bool`, `openymax? -> bool`, `openzmax? -> bool`
   - X, Y, Z 軸方向の範囲の最小値・最大値のそれぞれについて、無限大であれば真を返します。
 
-* `openxmin！ -> nil`
-* `openymin！ -> nil`
-* `openzmin！ -> nil`
-* `openxmax！ -> nil`
-* `openymax！ -> nil`
-* `openzmax！ -> nil`
+* `openxmin！ -> nil`, `openymin！ -> nil`, `openzmin！ -> nil`, `openxmax！ -> nil`, `openymax！ -> nil`, `openzmax！ -> nil`
   - X, Y, Z 軸方向の範囲の最小値・最大値のそれぞれについて、無限大に設定します。破壊的メソッドです。
 
-* `xthin?(tol) -> bool`
-* `ythin?(tol) -> bool`
-* `zthin?(tol) -> bool`
+* `xthin?(tol) -> bool`, `ythin?(tol) -> bool`, `zthin?(tol) -> bool`
   - X, Y, Z 軸方向のそれぞれの範囲の大きさが、`tol` で指定したトレランス以下の場合、真を返します。
+
+* `center -> XYZ`
+  - バウンディングボックスの中心座標を取得します。いずれかの軸方向の範囲が無限大だった場合、値は保証されません。
+
+* `xsize -> float`, `ysize -> float`, `zsize -> float`
+  - バウンディングボックスの各軸方向の大きさを取得します。いずれかの軸方向の範囲が無限大だった場合、値は保証されません。
+
+* `out?(BndBox) -> bool`
+  - 指定したバウンディングボックスがこのバウンディングボックスの外にあるかどうかを取得します。一部でも重なっていれば偽を返します。
