@@ -21,35 +21,28 @@
 * `-self -> Vec`
 * `self * float -> Vec`
 * `self / float -> Vec`
-* `inspect -> nil`
+* `inspect -> String`, `to_s -> String`
+  - Vec オブジェクトが保持している要素を人間が読める文字列にして返します。
+
+* `x -> float`, `x=float`
+  - X の値を取得、設定します。
+
+* `y -> float`, `y=float`
+  - Y の値を取得、設定します。
+
+* `z -> float`, `z=float`
+  - Z の値を取得、設定します。
+
+* `to_a -> nil`, `to_ary -> nil`, `to_xyz -> nil`
+  - ベクトルを X, Y, Z の要素を並べた Array オブジェクトにして返します。
+
+* `equal?(Vec) -> bool`
   - .
-* `to_s -> nil`
+* `normal?(Vec) -> bool`
   - .
-* `x -> nil`
+* `opposite? -> bool`
   - .
-* `x= -> nil`
-  - .
-* `y -> nil`
-  - .
-* `y= -> nil`
-  - .
-* `z -> nil`
-  - .
-* `z= -> nil`
-  - .
-* `to_a -> nil`
-  - .
-* `to_ary -> nil`
-  - .
-* `to_xyz -> nil`
-  - .
-* `equal? -> nil`
-  - .
-* `normal? -> nil`
-  - .
-* `opposite? -> nil`
-  - .
-* `parallel? -> nil`
+* `parallel? -> bool`
   - .
 * `normalize -> nil`
   - .
