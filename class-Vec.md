@@ -2,7 +2,7 @@
 
 ベクトルを扱うためのクラスです。これは Open CASCADE の gp_Vec クラスの機能をラッピングしたクラスであり、Ruby の Vector クラスとは別のものです。
 
-## クラスメソッド
+## 特異メソッド
 
 * `new(x, y, z) -> Vec`
 * `zero -> Vec`, `origin -> Vec`
