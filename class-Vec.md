@@ -90,3 +90,8 @@
   - 与えられたベクトルとの内積を取得します。
 
 * `dot_cross(Vec1, Vec2) -> float`
+* `cross_cross(Vec1, Vec2) -> Vec`
+* `cross_cross!(Vec1, Vec2) -> self`
+* `cross_mag -> float`
+* `cross_square_mag -> float`
+* `square_mag -> float`
