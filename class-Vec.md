@@ -49,11 +49,11 @@
 * `normal! -> self`
   - ベクトルを正規化します。破壊的メソッドです。
 
-* `opposite?(Vec, anguler_tol) -> bool`
-  - 与えられたベクトルがこのベクトルに反転していれば真を返します。
-
 * `parallel?(Vec, angular_tol) -> bool`
   - 与えられたベクトルがこのベクトルと平行であれば真を返します。
+
+* `reverse?(Vec, anguler_tol) -> bool`
+  - 与えられたベクトルがこのベクトルに反転していれば真を返します。
 
 * `reverse -> Vec`
   - 反転ベクトルを返します。
