@@ -1,6 +1,6 @@
 ## 要約
 
-Prim モジュールは、プリミティブを作成するモジュール関数を提供するモジュールです。
+Prim モジュールは、プリミティブを作成するモジュール関数を提供するモジュールです。 Open CASCADE における [BRepPrimAPI](http://dev.opencascade.org/doc/refman/html/package_brepprimapi.html) パッケージに対応しています。
 
 ## モジュール関数
 
