@@ -16,37 +16,56 @@ Build モジュールは、 [[Shape|class-Shape]] オブジェクトを生成す
 * `infline(op, dir) -> Shape`
   - 無限直線を作成します。
 
-* `polyline(ps) -> Shape`
-  - 点列 ps からポリラインを作成します。
+* `polyline([p1, p2, ... ]) -> Shape`
+  - 2要素以上の点を含む点列からポリラインを作成します。
 
-* `curve(ps, vs=nil) -> Shape`
-  - 点列 ps を通過する曲線を作成します。vs は入出力ベクトルの列です。 ps の要素数と vs の要素数は一致する必要があります。入出力ベクトルを明示的に指定しなくてもよい vs 中の要素には nil を指定します。
+* `curve([p1, p2, ...], [v1, v2, ...]=nil) -> Shape`
+  - 2要素以上の点を含む点列を通過する曲線を作成します。第2引数は入出力ベクトルの列です。 点列の要素数とベクトル列の要素数は一致する必要があります。入出力ベクトルを明示的に指定しなくてもよい要素には nil を指定します。
 
-* `wire(es, tol=0.001) -> Shape`
-  - エッジのリストからワイヤーを生成します。
+* `wire([e1, ...], tol=0.001) -> Shape`
+  - 1つ以上のエッジを含むリストからワイヤーを生成します。第2引数はワイヤーとして各々のエッジを結合するための距離トレランスです。
 
-* `arc -> Shape`
-  - .
-* `arc3p -> Shape`
-  - .
-* `circle -> Shape`
-  - .
-* `circle3p -> Shape`
-  - .
-* `plane -> Shape`
-  - .
-* `face -> Shape`
-  - .
-* `infplane -> Shape`
-  - .
-* `polygon -> Shape`
-  - .
+* `arc(op, dir, vx, radius, start_angle, term_angle) -> Shape`
+  - 円弧を作成します。各引数は次のとおりです。
+    - op 原点
+    - dir 方向
+    - vx v軸方向
+    - radius 半径
+    - start_angle 開始角(ラジアン)
+    - term_angle 終了角(ラジアン)
+
+* `arc3p(p1, p2, p3) -> Shape`
+  - 3点を通過する円弧を作成します。
+
+* `circle(op, dir, radius) -> Shape`
+  - 原点、方向、半径を指定して円を作成します。
+
+* `circle3p(p1, p2, p3) -> Shape`
+  - 3点を通過する円を作成します。
+
+* `plane(op, norm, vdir, umin, umax, vmin, vmax) -> Shape`
+  - 矩形状の平面を作成します。各引数は次のとおりです。
+    - op 原点
+    - norm 法線方向
+    - vdir v軸方向
+    - umin u軸方向の範囲の最小値
+    - umax u軸方向の範囲の最大値
+    - vmin v軸方向の範囲の最小値
+    - vmax v軸方向の範囲の最大値
+
+* `face(wire, force_plane) -> Shape`
+  - 与えられた wire を外周線とする面を生成します。 force_plane を真にすると、強制的に平面として作成を試みます。
+
+* `infplane(op, norm) -> Shape`
+  - 原点 op を通過し、法線方向 norm を持つ無限平面を作成します。
+
+* `polygon([p1, p2, p3, ...], force_plane) -> Shape`
+  - 与えられた点列を外周線とする面を生成します。 force_plane を真にすると、強制的に平面として作成を試みます。
+
 * `nurbscurve -> Shape`
-  - .
 * `beziersurf -> Shape`
-  - .
 * `nurbssurf -> Shape`
-  - .
+
 * `sewing -> Shape`
   - .
 * `solid -> Shape`
