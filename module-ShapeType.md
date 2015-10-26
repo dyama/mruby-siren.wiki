@@ -1,4 +1,4 @@
-[[ShapeType|module-ShapeType]] モジュールは、[[Shape|class-Shape]] オブジェクトの内部タイプを表す定数値を格納しているモジュールです。
+[[ShapeType|module-ShapeType]] モジュールは、[[Shape|class-Shape]] オブジェクトの内部タイプを表す定数値を格納しているモジュールです。 Open CASCADE の [TopAbs_ShapeEnum](http://dev.opencascade.org/doc/refman/html/_top_abs___shape_enum_8hxx.html) 列挙子に対応しています。
 
 ![](http://siren.xyz/res/shapetype.png)
 
@@ -13,8 +13,6 @@
 |6|EDGE|エッジ|
 |7|VERTEX|バーテックス|
 |8|SHAPE|シェイプ|
-
-Open CASCADE の [TopAbs_ShapeEnum](http://dev.opencascade.org/doc/refman/html/_top_abs___shape_enum_8hxx.html) 列挙子に対応しています。
 
 ## 定数
 
