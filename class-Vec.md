@@ -40,8 +40,8 @@
 * `equal?(Vec, liner_tol, anguler_tol) -> bool`
   - 与えられたベクトルとトレランスを用い比較し、同一であれば真を返します。
 
-* `normal? -> bool`
-  - ベクトルが正規化されていれば真を返します。
+* `normal?(Vec, anguler_tol) -> bool`
+  - 与えられたベクトルがこのベクトルの単位ベクトルであれば真を返します。
 
 * `normal -> Vec`
   - 正規化したベクトルを返します。
