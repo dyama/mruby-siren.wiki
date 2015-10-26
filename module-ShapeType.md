@@ -14,6 +14,14 @@
 |7|VERTEX|バーテックス|
 |8|SHAPE|シェイプ|
 
+## モジュール関数
+
+* `to_s(type) -> String`
+  - `type` で指定された番号に対応するシェイプタイプ名を文字列として返します。
+
+* `to_i(typename) -> Integer`
+  - `typename` で指定された文字列に対応するシェイプタイプ番号を整数値で返します。
+
 ## 定数
 
 * `COMPOUND -> Integer`
