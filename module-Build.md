@@ -1,46 +1,48 @@
 ## 要約
 
+Build モジュールは、 [[Shape|class-Shape]] オブジェクトを生成するためのメソッド群が用意されています。 Open CASCADE における BRepBuilderAPI パッケージに相当します。
+
 ## モジュール関数
 
-* `copy -> nil`
+* `copy -> Shape`
   - .
-* `vertex -> nil`
+* `vertex -> Shape`
   - .
-* `line -> nil`
+* `line -> Shape`
   - .
-* `infline -> nil`
+* `infline -> Shape`
   - .
-* `polyline -> nil`
+* `polyline -> Shape`
   - .
-* `curve -> nil`
+* `curve -> Shape`
   - .
-* `wire -> nil`
+* `wire -> Shape`
   - .
-* `arc -> nil`
+* `arc -> Shape`
   - .
-* `arc3p -> nil`
+* `arc3p -> Shape`
   - .
-* `circle -> nil`
+* `circle -> Shape`
   - .
-* `circle3p -> nil`
+* `circle3p -> Shape`
   - .
-* `plane -> nil`
+* `plane -> Shape`
   - .
-* `face -> nil`
+* `face -> Shape`
   - .
-* `infplane -> nil`
+* `infplane -> Shape`
   - .
-* `polygon -> nil`
+* `polygon -> Shape`
   - .
-* `nurbscurve -> nil`
+* `nurbscurve -> Shape`
   - .
-* `beziersurf -> nil`
+* `beziersurf -> Shape`
   - .
-* `nurbssurf -> nil`
+* `nurbssurf -> Shape`
   - .
-* `sewing -> nil`
+* `sewing -> Shape`
   - .
-* `solid -> nil`
+* `solid -> Shape`
   - .
-* `compound -> nil`
+* `compound -> Shape`
   - .
