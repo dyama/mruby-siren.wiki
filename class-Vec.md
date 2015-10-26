@@ -49,19 +49,20 @@
 * `normal! -> nil`
   - ベクトルを正規化します。破壊的メソッドです。
 
-* `opposite? -> bool`
-  - .
-* `parallel? -> bool`
-  - .
-* `reverse -> nil`
-  - .
+* `opposite?(Vec, anguler_tol) -> bool`
+  - 与えられたベクトルがこのベクトルに反転していれば真を返します。
+
+* `parallel?(Vec, angular_tol) -> bool`
+  - 与えられたベクトルがこのベクトルと平行であれば真を返します。
+
+* `reverse -> Vec`
+  - 反転ベクトルを返します。
+
 * `reverse! -> nil`
-  - .
-* `angle -> nil`
-  - .
-* `magnitude -> nil`
-  - .
-* `size -> nil`
-  - .
-* `length -> nil`
-  - .
+  - 反転します。破壊的メソッドです。
+
+* `angle(Vec) -> float`
+  - 与えられたベクトルへの角度をラジアンで返します。
+
+* `magnitude -> nil`, `size -> nil`, `length -> nil`
+  - ベクトルの大きさを返します。
