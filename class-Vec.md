@@ -16,6 +16,7 @@
 ## インスタンスメソッド
 
 * `self == other -> bool`
+  - ベクトル同士を比較し、同一であれば真を返します。トレランスを用いたより柔軟な比較は Ｖｅｃ．equal？ メソッドを用います。
 * `self + other -> Vec`
 * `self - other -> Vec`
 * `-self -> Vec`
@@ -36,8 +37,9 @@
 * `to_a -> nil`, `to_ary -> nil`, `to_xyz -> nil`
   - ベクトルを X, Y, Z の要素を並べた Array オブジェクトにして返します。
 
-* `equal?(Vec) -> bool`
+* `equal?(Vec, liner_tol, anguler_tol) -> bool`
   - .
+
 * `normal?(Vec) -> bool`
   - .
 * `opposite? -> bool`
