@@ -8,7 +8,7 @@ Shape クラスは siren 上で 3D 形状を表すためのクラスです。す
   - この形状の [[BndBox|class-BndBox]] を返します。
 
 * `equal?(shape) -> bool`
-  - Open CASCADE の TopoDS_Shape のインスタンスが shape のものと同一であれば真を返します。
+  - Open CASCADE の [TopoDS_Shape](http://dev.opencascade.org/doc/refman/html/class_topo_d_s___shape.html) のインスタンスが shape のものと同一であれば真を返します。
 
 * `explore(ShapeType, filter){ |shape, depth| ... } -> self`
   - 内包する構成要素を [[ShapeType|module ShapeType]] で指定したタイプに基づき取得します。depth は取得した shape が属する階層を表します。また、filter に ShapeType を指定すると、そのタイプに内包される要素を取得しません。filter および depth は省略可能です。
