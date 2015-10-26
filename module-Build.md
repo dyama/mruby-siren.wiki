@@ -7,7 +7,7 @@ Build モジュールは、 [[Shape|class-Shape]] オブジェクトを生成す
 * `copy(shape, copy_geom=true) -> Shape`
   - shape を複製します。 copy_geom が真の時、ジオメトリーも含めて複製します。
 
-* `vertex(XYZ) -> Shape`
+* `vertex([x, y, z]) -> Shape`
   - バーテックスを作成します。
 
 * `line(sp, tp) -> Shape`
