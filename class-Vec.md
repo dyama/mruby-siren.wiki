@@ -38,17 +38,20 @@
   - ベクトルを X, Y, Z の要素を並べた Array オブジェクトにして返します。
 
 * `equal?(Vec, liner_tol, anguler_tol) -> bool`
-  - .
+  - 与えられたベクトルとトレランスを用い比較し、同一であれば真を返します。
 
-* `normal?(Vec) -> bool`
-  - .
+* `normal? -> bool`
+  - ベクトルが正規化されていれば真を返します。
+
+* `normal -> Vec`
+  - 正規化したベクトルを返します。
+
+* `normal! -> nil`
+  - ベクトルを正規化します。破壊的メソッドです。
+
 * `opposite? -> bool`
   - .
 * `parallel? -> bool`
-  - .
-* `normalize -> nil`
-  - .
-* `normalize! -> nil`
   - .
 * `reverse -> nil`
   - .
