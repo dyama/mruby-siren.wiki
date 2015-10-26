@@ -79,3 +79,9 @@
 
 * `magnitude -> nil`, `size -> nil`, `length -> nil`
   - ベクトルの大きさを返します。
+
+* `cross(Vec) -> Vec`
+  - 与えられたベクトルとの外積(クロス積)ベクトルを取得する。
+
+* `dot(Vec) -> float`
+  - 与えられたベクトルとの内積を取得する。
