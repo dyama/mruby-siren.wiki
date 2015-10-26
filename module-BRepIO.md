@@ -10,5 +10,5 @@ BRepIO モジュールは、Open CASCADE BRep ファイルを読み書きする�
 * `load(path) -> Shape`
   - 指定した path に含まれる形状を読み込み、 [[Shape|class-Shape]] オブジェクトとして返します。
 
-* `dump -> nil`
+* `dump(shape) -> nil`
   - 指定した shape を文字列として標準出力にダンプします。
