@@ -95,3 +95,27 @@
 * `cross_mag -> float`
 * `cross_square_mag -> float`
 * `square_mag -> float`
+
+* `mirror(Vec) -> Vec`
+  - 与えられたベクトル方向にこのベクトルを反転させたベクトルを返します。
+
+* `mirror!(Vec) -> self`
+  - 与えられたベクトル方向にこのベクトルを反転させます。破壊的メソッドです。
+
+* `rotate(Vec, angle) -> Vec`
+  - 与えられたベクトルを回転軸とし、angle 分回転させたベクトルを返します。
+
+* `rotate!(Vec, angle) -> self`
+  - 与えられたベクトルを回転軸とし、angle 分回転させます。破壊的メソッドです。
+
+* `scale(factor) -> Vec`
+  - 与えられた倍数で拡縮を行なったベクトルを返します。
+
+* `scale!(factor) -> self`
+  - 与えられた倍数で拡縮を行います。破壊的メソッドです。
+
+* `transform(Trans) -> Vec`
+  - 与えられた [[Trans|class-Trans]] オブジェクトの行列情報を用いて回転・反転・拡縮を行なったベクトルを返します。
+
+* `transform！(Trans) -> self`
+  - 与えられた [[Trans|class-Trans]] オブジェクトの行列情報を用いて回転・反転・拡縮を行います。破壊的メソッドです。
