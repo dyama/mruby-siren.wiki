@@ -4,13 +4,13 @@
 
 ### クラス
 
-* [[Shape クラス|class-Shape]]
-* [[Vec クラス|class-Vec]]
 * [[BndBox クラス|class-BndBox]]
-* [[Loc クラス|class-Loc]]
-* [[Trans クラス|class-Trans]]
 * [[Curve クラス|class-Curve]]
+* [[Loc クラス|class-Loc]]
+* [[Shape クラス|class-Shape]]
 * [[Surface クラス|class-Surface]]
+* [[Trans クラス|class-Trans]]
+* [[Vec クラス|class-Vec]]
 
 ### モジュール
 
