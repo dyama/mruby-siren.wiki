@@ -5,7 +5,7 @@ Shape クラスは siren 上で 3D 形状を表すためのクラスです。す
 ## インスタンスメソッド
 
 * `bndbox -> BndBox`
-  - この形状の [[BndBox|class-BndBox]] を返します。
+  - この形状を内包する [[BndBox|class-BndBox]] オブジェクトを返します。
 
 * `equal?(shape) -> bool`
   - Open CASCADE の [TopoDS_Shape](http://dev.opencascade.org/doc/refman/html/class_topo_d_s___shape.html) のインスタンスが shape のものと同一であれば真を返します。
@@ -24,8 +24,8 @@ Shape クラスは siren 上で 3D 形状を表すためのクラスです。す
 * `hashcode(upper) -> Integer`
   - ハッシュコードを返します。戻り値は upper で指定された正の整数値以下の値になります。より具体的に述べると、OpenCASCADE の TopoDS_Shape::HashCode() の結果を返します。
 
-* `location -> Vec`
-  - 存在する基点位置を返します。幾何そのものが存在している位置ではなく、トポロジーによる基点位置であることに注意してください。幾何そのものが存在している位置は、bndbox で取得できます。
+* `loc -> Loc`
+  - この形状の [[Loc|class-Loc]] オブジェクトを返します。
 
 * `null? -> bool`
   - 空の形状であれば真を返します。より具体的に述べると、OpenCASCADE の TopoDS_Shape::IsNull() の結果を返します。
