@@ -62,13 +62,20 @@ Build モジュールは、 [[Shape|class-Shape]] オブジェクトを生成す
 * `polygon([p1, p2, p3, ...], force_plane) -> Shape`
   - 与えられた点列を外周線とする面を生成します。 force_plane を真にすると、強制的に平面として作成を試みます。
 
-* `nurbscurve -> Shape`
-* `beziersurf -> Shape`
-* `nurbssurf -> Shape`
+* `nurbscurve(degree, knots, mults, poles, ws=nil, first=nil, last=nil) -> Shape`
+  - NURBS 曲線を生成します。
 
-* `sewing -> Shape`
-  - .
-* `solid -> Shape`
-  - .
-* `compound -> Shape`
-  - .
+* `beziersurf(ps, ws=[]) -> Shape`
+  - Bezier曲面を生成します。
+
+* `nurbssurf(udeg, vdeg, uknots, vknots, poles, wire=nil) -> Shape`
+  - NURBS 曲面を生成します。
+
+* `sewing([face1, face2, ...], tol=nil) -> Shape`
+  - フェイスのリストからシェルを作成します。
+
+* `solid(shell) -> Shape`
+  - シェルからソリッドを作成します。
+
+* `compound([shape1, shape2, ...]) -> Shape`
+  - 1つ以上のシェイプのリストからコンパウンドを作成します。
