@@ -4,3 +4,4 @@ The following documentation is only Japanese for now. We need translators for En
 * [Official web page](http://siren.xyz/) … 公式ページ
 * [Official tutorial](http://siren.xyz/tutorial.html) … チュートリアル
 * [[Reference manual]] … リファレンス マニュアル
+* [[Sample]] … サンプル スクリプト集
