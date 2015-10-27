@@ -5,54 +5,69 @@ Trans クラスは、幾何形状のトランスフォーメーション(変形)
 ## 特異メソッド
 
 * `new -> Trans`
-  - 空の Trans オブジェクトを作成します。
+  - 初期状態の Trans オブジェクトを作成します。
 
 ## インスタンスメソッド
 
 * `inspect -> String`, `to_s -> String`
   - Trans オブジェクトが格納している行列を人間の目で読める文字列として返します。
 
-* `invert -> nil`
+* `invert -> Trans`, `reverse -> Trans`
+  - 逆行列を返します。
+
+* `invert! -> self`, `reverse! -> self`
+  - 逆行列に変換します。破壊的メソッドです。
+
+* `matrix -> Array`, `to_a -> Array`, `to_ary -> Array`
+  - 行列を Array オブジェクトとして返します。
+
+* `matrix = Array -> nil`
+  - Array オブジェクトで行列を設定します。
+
+* `mirror!(op, norm=nil, vx=nil) -> nil`
+  - 鏡面移動します。 norm, vx の両方を省略すると、点対象の鏡面移動を行います。 vx のみを省略すると線対象、すべて指定すると面対象となります。
+
+* `multiply(other) -> Trans`
   - .
-* `invert! -> nil`
+
+* `multiply! -> self`
   - .
-* `matrix -> nil`
-  - .
-* `matrix= -> nil`
-  - .
-* `mirror! -> nil`
-  - .
-* `multiply -> nil`
-  - .
-* `multiply! -> nil`
-  - .
+
 * `negative? -> nil`
   - .
+
 * `power -> nil`
   - .
-* `power! -> nil`
+
+* `power! -> self`
   - .
-* `reverse -> nil`
+
+* `reverse! -> self`
   - .
-* `reverse! -> nil`
+
+* `rotate! -> self`
   - .
-* `rotate! -> nil`
-  - .
+
 * `rotatef -> nil`
   - .
+
 * `rotatef= -> nil`
   - .
-* `scale! -> nil`
+
+* `scale! -> self`
   - .
+
 * `scalef -> nil`
   - .
+
 * `scalef= -> nil`
   - .
-* `to_a -> nil`, `to_ary -> nil`
+
+* `translate! -> self`
   - .
-* `translate! -> nil`
-  - .
+
 * `translatef -> nil`
   - .
+
 * `translatef= -> nil`
   - .
