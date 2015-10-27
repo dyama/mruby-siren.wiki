@@ -24,8 +24,8 @@ Shape クラスは siren 上で 3D 形状を表すためのクラスです。す
 * `hashcode(upper) -> Integer`
   - ハッシュコードを返します。戻り値は upper で指定された正の整数値以下の値になります。より具体的に述べると、OpenCASCADE の TopoDS_Shape::HashCode() の結果を返します。
 
-* `loc -> Loc`, `loc = Loc`
-  - この形状の [[Loc|class-Loc]] オブジェクトを取得、設定します。
+* `trans -> Trans`, `trans = Trans`
+  - この形状の [[Trans|class-Trans]] オブジェクトを取得、設定します。
 
 * `null? -> bool`
   - 空の形状であれば真を返します。より具体的に述べると、OpenCASCADE の TopoDS_Shape::IsNull() の結果を返します。
