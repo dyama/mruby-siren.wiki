@@ -6,7 +6,6 @@
 
 * [[BndBox クラス|class-BndBox]]
 * [[Curve クラス|class-Curve]]
-* [[Loc クラス|class-Loc]]
 * [[Shape クラス|class-Shape]]
 * [[Surface クラス|class-Surface]]
 * [[Trans クラス|class-Trans]]
