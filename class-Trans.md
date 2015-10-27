@@ -28,46 +28,43 @@ Trans クラスは、幾何形状のトランスフォーメーション(変形)
   - 鏡面移動します。 norm, vx の両方を省略すると、点対象の鏡面移動を行います。 vx のみを省略すると線対象、すべて指定すると面対象となります。
 
 * `multiply(other) -> Trans`
-  - .
+  - この Trans オブジェクトと other をかけ合わせた Trans オブジェクトを返します。
 
-* `multiply! -> self`
-  - .
+* `multiply!(other) -> self`
+  - この Trans オブジェクトと other をかけ合わせて設定します。破壊的メソッドです。
 
 * `negative? -> nil`
-  - .
+  - 
 
-* `power -> nil`
-  - .
+* `power(n) -> Trans`
+  - この Trans オブジェクトを n 回べき乗した Trans オブジェクトを返します。
 
-* `power! -> self`
-  - .
+* `power!(n) -> self`
+  - この Trans オブジェクトを n 回べき乗します。破壊的メソッドです。
 
-* `reverse! -> self`
-  - .
+* `rotate!(op, dir, angle) -> self`
+  - 軸を指定して angle 分回転します。破壊的メソッドです。
 
-* `rotate! -> self`
-  - .
+* `rotatef -> [[x, y, z], angle]`
+  - 
 
-* `rotatef -> nil`
-  - .
+* `rotatef = [[x, y, z], angle] -> nil`
+  - 
 
-* `rotatef= -> nil`
-  - .
+* `scale!(f) -> self`
+  - この Trans オブジェクトを係数 f (拡大率)を用い拡縮します。破壊的メソッドです。
 
-* `scale! -> self`
-  - .
+* `scalef -> float`
+  - 拡縮係数(拡大率)を取得します。
 
-* `scalef -> nil`
-  - .
+* `scalef = float -> nil`
+  - 拡縮係数(拡大率)を設定します。
 
-* `scalef= -> nil`
-  - .
+* `translate!(vec) -> self`
+  - この Trans オブジェクトをベクトル vec で平行移動します。破壊的メソッドです。
 
-* `translate! -> self`
-  - .
+* `translatef -> [x, y, z]`
+  - 移動量を取得します。
 
-* `translatef -> nil`
-  - .
-
-* `translatef= -> nil`
-  - .
+* `translatef = [x, y, z] -> nil`
+  - 移動量を設定します。
