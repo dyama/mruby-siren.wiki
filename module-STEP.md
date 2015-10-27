@@ -1,0 +1,11 @@
+## 要約
+
+STEP モジュールは、 STEP ファイルを読み書きするためのモジュール関数を提供します。
+
+## モジュール関数
+
+* `save(shape, path) -> nil`, `write(shape, path) -> nil`
+  - 指定した shape をファイルに出力します。
+
+* `load(path) -> Shape`, `read(path) -> Shape`
+  - 指定した path に含まれる形状を読み込み、 [[Shape|class-Shape]] オブジェクトとして返します。(*未実装)
