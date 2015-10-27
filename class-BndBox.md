@@ -8,10 +8,10 @@
 
 ## インスタンスメソッド
 
-* `min -> XYZ`
+* `min -> [x, y, z]`
   - バウンディングボックスが示す最小位置を返します。
 
-* `max -> XYZ`
+* `max -> [x, y, z]`
   - バウンディングボックスが示す最大位置を返します。
 
 * `void? -> bool`
@@ -38,7 +38,7 @@
 * `xthin?(tol) -> bool`, `ythin?(tol) -> bool`, `zthin?(tol) -> bool`
   - X, Y, Z 軸方向のそれぞれの範囲の大きさが、`tol` で指定したトレランス以下の場合、真を返します。
 
-* `center -> XYZ`
+* `center -> [x, y, z]`
   - バウンディングボックスの中心座標を取得します。いずれかの軸方向の範囲が無限大だった場合、値は保証されません。
 
 * `xsize -> float`, `ysize -> float`, `zsize -> float`
