@@ -15,3 +15,11 @@ IGES に含まれる曲線を抽出し、DXF のポリラインとして変換�
 siren スクリプト: https://github.com/dyama/mruby-siren/blob/master/examples/iges-curve2dxf-polyline.rb
 
 ![](http://siren.xyz/res/iges2dxf.png)
+
+### 最小二乗法による二次元直線の算出
+
+複数の座標値を入力し、最小二乗法を用いて二次元直線式 y = a * x + b の算出を行うスクリプトです。
+
+siren スクリプト: https://github.com/dyama/mruby-siren/blob/master/examples/least-squares-method-2d.rb
+
+![](http://siren.xyz/res/least-square.png)
