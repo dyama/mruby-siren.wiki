@@ -8,6 +8,6 @@ siren スクリプト: https://github.com/dyama/mruby-siren/blob/master/examples
 
 ### IGES 曲線を DXF ポリラインに変換
 
-![](http://siren.xyz/res/igse2dxf.png)
+![](http://siren.xyz/res/iges2dxf.png)
 
 siren スクリプト: https://github.com/dyama/mruby-siren/blob/master/examples/iges-curve2dxf-polyline.rb
