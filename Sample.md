@@ -18,7 +18,7 @@ siren スクリプト: https://github.com/dyama/mruby-siren/blob/master/examples
 
 ### 最小二乗法による二次元直線の算出
 
-複数の座標値を入力し、最小二乗法を用いて二次元直線式 y = a * x + b の算出を行うスクリプトです。
+複数の座標値を入力し、最小二乗法を用いて二次元直線の式 `y = a * x + b` の算出を行うスクリプトです。
 
 siren スクリプト: https://github.com/dyama/mruby-siren/blob/master/examples/least-squares-method-2d.rb
 
