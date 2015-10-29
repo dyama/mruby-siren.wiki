@@ -6,9 +6,13 @@ Shape クラスは siren 上で 3D 形状を表すためのクラスです。す
 
 Shape オブジェクトに定義される特異メソッドは、`shapetype` のタイプに依存します。詳しくは次のページを参照してください。
 
-* EDGE タイプの特異メソッド
-* WIRE タイプの特異メソッド
-* FACE タイプの特異メソッド
+* [[VERETEX|singleton-methods-Vertex]]
+* [[EDGE|singleton-methods-Edge]]
+* [[WIRE|singleton-methods-Wire]]
+* [[FACE|singleton-methods-Face]]
+* [[SHELL|singleton-methods-Shell]]
+* [[COMPSOLID|singleton-methods-Compsolid]]
+* [[COMPOUND|singleton-methods-Compound]]
 
 ## インスタンスメソッド
 
