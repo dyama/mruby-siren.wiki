@@ -11,6 +11,8 @@ Filler クラスは、高度な幾何演算によって複雑な曲面を生成�
 5. done? メソッドで計算結果を取得します。
 6. done? が真の場合、face メソッドで結果の曲面を取得します。
 
+実際の siren スクリプトでの例は、[[こちら|https://github.com/dyama/mruby-siren/blob/master/examples/make-hull.rb]]にあります。
+
 ## 特異メソッド
 
 * `new(degree=3, nb_pts_on_cur=15, nb_iter=2, anisotropie=false, tol2d=0.00001, tol3d=0.0001, tolang=0.01, tolcurv=0.1, maxdeg=8, maxsegments=9) -> self`
