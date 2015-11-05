@@ -1,6 +1,6 @@
 ## 要約
 
-Filler クラスは、高度な幾何演算によって複雑な曲面を生成するためのクラスです。主に穴埋め（Filling）用途に用いられます。 Open CASCADE の [BRepFill_Filling](http://dev.opencascade.org/doc/refman/html/class_b_rep_fill___filling.html) クラスに相当します。
+Filler クラスは、高度な幾何演算によって複雑な曲面を生成するためのクラスです。主に外周線とサポート（曲面が通過する）点・線を用いた穴埋め（Filling）用途に用いられます。 Open CASCADE の [BRepFill_Filling](http://dev.opencascade.org/doc/refman/html/class_b_rep_fill___filling.html) クラスに相当します。
 
 ### 使用方法
 
