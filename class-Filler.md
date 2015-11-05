@@ -2,7 +2,7 @@
 
 Filler クラスは、高度な幾何演算によって複雑な曲面を生成するためのクラスです。主に穴埋め（Filling）用途に用いられます。 Open CASCADE の [BRepFill_Filling](http://dev.opencascade.org/doc/refman/html/class_b_rep_fill___filling.html) クラスに相当します。
 
-## 使用方法
+### 使用方法
 
 1. new メソッドでインスタンスを作成します。
 2. add_bound メソッドで外周線となるエッジを追加します。
@@ -12,6 +12,10 @@ Filler クラスは、高度な幾何演算によって複雑な曲面を生成�
 6. done? が真の場合、face メソッドで結果の曲面を取得します。
 
 実際の siren スクリプトでの例は、[[こちら|https://github.com/dyama/mruby-siren/blob/master/examples/make-hull.rb]]にあります。
+
+### 注意
+
+* 外周線が破綻していたり、サポートとなる点や線が数学的に解を算出できないような状態の場合、計算が失敗し曲面を生成することができません。
 
 ## 特異メソッド
 
