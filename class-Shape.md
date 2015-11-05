@@ -82,8 +82,8 @@ Shape オブジェクトに定義される特異メソッドは、`shapetype` �
 * `shapetype -> Integer`
   - タイプを返します。(to be [[ShapeType|module-ShapeType]])
 
-* `section(shape1, shape2) -> Shape`
-  - shape1 と shape2 の交点または交線を返します。
+* `section(other) -> Shape`
+  - other との交点または交線を返します。
 
 * `volume -> float`
   - 形状の容積を返します。
