@@ -5,6 +5,13 @@
 ## 特異メソッド
 
 * `normal -> Vec`
+  - uvパラメータにおける法線ベクトルを返します。
+
 * `to_bezier -> Shape`
-* `split(wire) -> Shape`
+  - ジオメトリーを NURBS 曲面から BEZIER 曲面に変換します。
+
+* `split(wire) -> [face, ...]`
+  - 指定された面上線 wire で曲面を分割したものを返します。
+
 * `triangle -> Shape`
+  - 曲面を3角形面の集合に変換します。
