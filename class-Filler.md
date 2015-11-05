@@ -9,11 +9,21 @@ Filler クラスは、高度な幾何演算によって複雑な曲面を生成�
 
 ## インスタンス メソッド
 
-* `add_bound(edge, flag) -> nil`
-* `add() -> nil`
+* `add_bound(edge, order) -> nil`
+  - 生成する曲面の外周線となるエッジを追加します。
+
+* `add(edge|point) -> nil`
+  - 生成する曲面が通過する点・エッジを追加します。
+
 * `build -> nil`
+  - 曲面生成処理を実行します。
+
 * `done? -> bool`
+  - 曲面生成処理に成功していたら真を返します。
+
 * `face -> Shape | nil`
+  - 曲面生成処理にて生成されたフェイスを返します。
+
 * `g0error(index=nil) -> float`
 * `g1error(index=nil) -> float`
 * `g2error(index=nil) -> float`
