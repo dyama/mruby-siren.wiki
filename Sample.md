@@ -23,3 +23,11 @@ siren スクリプト: https://github.com/dyama/mruby-siren/blob/master/examples
 siren スクリプト: https://github.com/dyama/mruby-siren/blob/master/examples/least-squares-method-2d.rb
 
 ![](http://siren.xyz/res/least-square.png)
+
+### 商船の船型曲面の生成
+
+主要寸法を基に、商船(バルクキャリアー)の船型曲面を生成するスクリプトです。
+
+siren スクリプト: 
+
+![](http://siren.xyz/res/hullsurf.png)
