@@ -8,3 +8,13 @@ Filler クラスは、高度な幾何演算によって複雑な曲面を生成�
   - Filler オブジェクトを作成します。
 
 ## インスタンス メソッド
+
+* `add_bound(edge, flag) -> nil`
+* `add() -> nil`
+* `build -> nil`
+* `done? -> bool`
+* `face -> Shape | nil`
+* `g0error(index=nil) -> float`
+* `g1error(index=nil) -> float`
+* `g2error(index=nil) -> float`
+
