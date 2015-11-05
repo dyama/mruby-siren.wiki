@@ -28,6 +28,6 @@ siren スクリプト: https://github.com/dyama/mruby-siren/blob/master/examples
 
 主要寸法を基に、商船(バルクキャリアー)の船型曲面を生成するスクリプトです。
 
-siren スクリプト: 
+siren スクリプト: https://github.com/dyama/mruby-siren/blob/master/examples/make-hull.rb
 
 ![](http://siren.xyz/res/hullsurf.png)
