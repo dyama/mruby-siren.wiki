@@ -13,11 +13,29 @@ siren では、 Ruby の組み込みクラス Array (配列)クラスを用い�
 * `z -> Float, z=(value)`
   - Z の値を取得、設定します。 Z の値は配列の第2要素に格納されます。第2要素がない、もしくは非数値だった場合、メソッドは`0.0`を返します。
 
+* `xyz -> [x, y, z], xyz=(value)`
+  - X, Y, Z の値をまとめて取得、設定します。
+
 * `to_v -> Vec`
   - X, Y, Z の値を用い、それらの要素を持つ [[Vec|class-Vec]] 型を生成します。
 
+* `to(other) -> Vec`
+  - [[Array|class-Array]] 型の other への [[Vec|class-Vec]] 型を取得します。
+
+* `from(other) -> Vec`
+  - [[Array|class-Array]] 型の other からの [[Vec|class-Vec]] 型を取得します。
+
 * `dist(other) -> Float`
-  - [[Vec|class-Vec]] 型の other との2点間距離を取得します。
+  - [[Array|class-Array]] 型の other との2点間距離を取得します。
+
+* `center(other) -> [x, y, z]`
+  - [[Array|class-Array]] 型の other との中点座標値を取得します。
+
+* `translate(vec) -> [x, y, z]`
+  - [[Array|class-Array]] 型または [[Vec|class-Vec]] 型で点を移動したものを返します(非破壊的)。
+
+* `translate!(vec) -> self`
+  - [[Array|class-Array]] 型または [[Vec|class-Vec]] 型で点を移動します(破壊的)。
 
 ## 補足
 
