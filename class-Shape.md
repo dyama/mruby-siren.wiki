@@ -105,3 +105,27 @@ Shape オブジェクトに定義される特異メソッドは、`shapetype` �
 
 * `projwire(wire, dir) -> Shape`
   - この形状に対し [[Shape|class-Shape]] 型の wire を [[Vec|class-Vec]] 型の dir 方向に射影したものを返します。
+
+* `vertex? -> Bool`
+  - この形状が [[VERTEX|singleton-methods-Vertex]] 型の場合、真を返します。
+
+* `edge? -> Bool`
+  - この形状が [[EDGE|singleton-methods-Edge]] 型の場合、真を返します。
+
+* `wire? -> Bool`
+  - この形状が [[WIRE|singleton-methods-Wire]] 型の場合、真を返します。
+
+* `face? -> Bool`
+  - この形状が [[FACE|singleton-methods-Face]] 型の場合、真を返します。
+
+* `shell? -> Bool`
+  - この形状が [[SHELL|singleton-methods-Shell]] 型の場合、真を返します。
+
+* `solid? -> Bool`
+  - この形状が [[SOLID|singleton-methods-Solid]] 型の場合、真を返します。
+
+* `compsolid? -> Bool`
+  - この形状が [[COMPSOLID|singleton-methods-CompSolid]] 型の場合、真を返します。
+
+* `compound? -> Bool`
+  - この形状が [[COMPOUND|singleton-methods-Compound]] 型の場合、真を返します。
