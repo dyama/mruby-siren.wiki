@@ -44,7 +44,7 @@
 * `z -> float`, `z=float`
   - Z の値を取得、設定します。
 
-* `to_a -> nil`, `to_ary -> nil`, `to_xyz -> nil`
+* `to_a -> nil`, `to_ary -> nil`, `xyz -> nil`
   - ベクトルを X, Y, Z の要素を並べた Array オブジェクトにして返します。
 
 * `equal?(Vec, liner_tol, anguler_tol) -> bool`
