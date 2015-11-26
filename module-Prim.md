@@ -4,10 +4,10 @@ Prim モジュールは、プリミティブを作成するモジュール関数
 
 ## モジュール関数
 
-* `box(size, pos=Vec::origin) -> Shape`
+* `box(size, pos=[0, 0, 0]) -> Shape`
   - 直方体のソリッドを生成します。
 
-* `sphere(radius, pos=Vec::origin) -> Shape`
+* `sphere(radius, pos=[0, 0, 0]) -> Shape`
   - 球状のソリッドを生成します。
 
 * `cylinder(op, dir, radius, height, angle) -> Shape`
