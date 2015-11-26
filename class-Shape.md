@@ -11,6 +11,7 @@ Shape オブジェクトに定義される特異メソッドは、`shapetype` �
 * [[WIRE|singleton-methods-Wire]]
 * [[FACE|singleton-methods-Face]]
 * [[SHELL|singleton-methods-Shell]]
+* [[SOLID|singleton-methods-Solid]]
 * [[COMPSOLID|singleton-methods-Compsolid]]
 * [[COMPOUND|singleton-methods-Compound]]
 
