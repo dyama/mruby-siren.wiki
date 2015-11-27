@@ -7,7 +7,7 @@
 * `new([x, y, z]) -> Vec`
   - Vec オブジェクトを作成します。 引数を省略すると、 `[0, 0, 0]` の要素を持つベクトルが作成されます。
 
-* `zero -> Vec`, `origin -> Vec`
+* `zero -> Vec`
   - `[0, 0, 0]` の要素のベクトルを返します。
 
 * `xdir -> Vec`, `ydir -> Vec`, `zdir -> Vec`
