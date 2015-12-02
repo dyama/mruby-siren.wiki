@@ -13,5 +13,7 @@
 * `split(wire) -> [face, ...]`
   - 指定された面上線 wire で曲面を分割したものを返します。
 
-* `triangle -> Shape`
-  - 曲面を3角形面の集合に変換します。
+* `triangle(liner_deflection, angle) -> Shape`
+  - 曲面を3角形頂点座標のリストに変換します。
+    - liner_deflection : 曲面の歪み量
+    - angle : 角度
