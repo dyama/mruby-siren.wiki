@@ -1,5 +1,14 @@
 ## サンプルスクリプト集
 
+### 配管モデリング
+
+
+パイプの径、エルボの径と配管経路の点列を与えると配管モデルをモデリングする siren スクリプトです。このスクリプトの中では、2つの線分に内接する円弧を求めるメソッドが含まれています。これにより、エルボ部分の形状を面取り(フィレット)しています。
+
+siren スクリプト: https://github.com/dyama/mruby-siren/blob/master/examples/fillet-pipe.rb
+
+![](http://siren.xyz/wp-content/uploads/2016/01/siren-piping.png)
+
 ### フラクタル ツリー
 
 枝を生成するメソッド `tree()` を再帰的に呼び出し、フラクタルツリーを生成するスクリプトです。
