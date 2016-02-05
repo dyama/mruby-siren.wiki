@@ -6,27 +6,34 @@ Prim モジュールは、プリミティブを作成するモジュール関数
 
 * `box(size, pos=[0, 0, 0]) -> Shape`
   - 直方体のソリッドを生成します。
+  - ![](http://dev.opencascade.org/doc/overview/html/modeling_algos_image026.png)
 
 * `sphere(radius, pos=[0, 0, 0]) -> Shape`
   - 球状のソリッドを生成します。
+  - ![](http://dev.opencascade.org/doc/overview/html/modeling_algos_image031.png)
 
 * `cylinder(op, dir, radius, height, angle) -> Shape`
   - 円柱状のソリッドを生成します。
+  - ![](http://dev.opencascade.org/doc/overview/html/modeling_algos_image029.png)
 
 * `cone(op, dir, radius1, radius2, height, angle) -> Shape`
   - 円錐状のソリッドを生成します。
+  - ![](http://dev.opencascade.org/doc/overview/html/modeling_algos_image030.png)
 
 * `torus(op, dir, radius1, radius2, angle) -> Shape`
   - ドーナツ状のソリッドを生成します。
+  - ![](http://dev.opencascade.org/doc/overview/html/modeling_algos_image032.png)
 
 * `halfspace(surf, [x, y, z]) -> Shape`
   - ハーフスペース(半空間)と呼ばれる、surf (FACEまたはSHELL) を境界に持つ特殊な領域のソリッドを生成します。 第2引数で指定した座標側がソリッドの内側になります。指定した側のソリッドの大きさは無限大になります。指定した surf によって、世界が二分されるイメージです。このメソッドを使って作成したソリッドモデルは、主にブーリアン演算時に cut する際に用います。
 
 * `prism -> Shape`
   - 多面体ソリッドを生成します。未実装です。呼び出すと例外を吐きます。
+  - ![](http://dev.opencascade.org/doc/overview/html/modeling_algos_image034.png)
 
 * `revol -> Shape`
   - 未実装です。呼び出すと例外を吐きます。
+  - ![](http://dev.opencascade.org/doc/overview/html/modeling_algos_image035.png)
 
 * `revolution -> Shape`
   - 回転体ソリッドを生成します。未実装です。呼び出すと例外を吐きます。
