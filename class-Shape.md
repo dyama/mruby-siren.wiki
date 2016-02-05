@@ -114,14 +114,11 @@ elem.equal? box
 * `area -> float`
   - 形状の表面積を返します。
 
-* `common(other) -> Shape | nil`
+* `common(other) -> Shape | nil`, `fuse(other) -> Shape | nil`, `cut(other) -> Shape | nil`
   - other との AND 演算を行い、結果を返します。
-
-* `fuse(other) -> Shape | nil`
   - other との OR 演算を行い、結果を返します。
-
-* `cut(other) -> Shape | nil`
   - この形状に対し other で NOT 演算を行い、結果を返します。
+  - ![](http://dev.opencascade.org/doc/overview/html/modeling_algos_image036.png)
 
 * `projwire(wire, dir) -> Shape`
   - この形状に対し [[Shape|class-Shape]] 型の wire を [[Vec|class-Vec]] 型の dir 方向に射影したものを返します。
