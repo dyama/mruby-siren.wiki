@@ -115,9 +115,9 @@ elem.equal? box
   - 形状の表面積を返します。
 
 * `common(other) -> Shape | nil`, `fuse(other) -> Shape | nil`, `cut(other) -> Shape | nil`
-  - other との AND 演算を行い、結果を返します。
-  - other との OR 演算を行い、結果を返します。
-  - この形状に対し other で NOT 演算を行い、結果を返します。
+  - `common` は other との AND 演算を行った結果(重なる部分)を返します。非破壊的です。
+  - `fuse` は other との OR 演算を行った結果(合わせた部分)を返します。非破壊的です。
+  - `cut` は、この形状に対し other で NOT 演算を行った結果(引いて残った部分)を返します。非破壊的です。
   - ![](http://dev.opencascade.org/doc/overview/html/modeling_algos_image036.png)
 
 * `projwire(wire, dir) -> Shape`
