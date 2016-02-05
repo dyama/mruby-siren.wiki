@@ -33,3 +33,4 @@ Prim モジュールは、プリミティブを作成するモジュール関数
 
 * `wedge -> Shape`
   - ウェッジ(斧の刃のような形状)のソリッドを生成します。未実装です。呼び出すと例外を吐きます。
+  - ![](http://dev.opencascade.org/doc/overview/html/modeling_algos_image027.png)
