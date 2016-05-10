@@ -5,5 +5,5 @@ Wire 型の Shape オブジェクトでは、複数の Edge 型の Shape オブ�
 
 ## 特異メソッド
 
-* `edges -> Array`
+* `ordered_edges -> Array`
   - Wire に含まれる Edge のリストを接続している順番で返します。 `Shape#explore` メソッドでも Wire に内包する Edge を取得することができますが、こちらは接続順序を無視した並び順で Edge を返します。
