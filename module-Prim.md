@@ -5,7 +5,7 @@ Prim モジュールは、プリミティブを作成するモジュール関数
 ## モジュール関数
 
 * `box(size, pos=[0, 0, 0]) -> Shape`, `box2p(p1, p2) -> Shape`, `boxax(size, pos, dir) -> Shape`
-  - 直方体のソリッドを生成します。
+  - 直方体のソリッドを生成します。box(size)は左上、box(size, pos)は右上、box2pは左下、boxaxは右下の図です。
   - ![](http://dev.opencascade.org/doc/overview/html/modeling_algos_image026.png)
 
 * `sphere(radius, pos=[0, 0, 0]) -> Shape`
