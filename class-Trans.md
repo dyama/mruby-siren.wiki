@@ -6,8 +6,7 @@ Trans クラスは、幾何形状のトランスフォーメーション(変形)
 
 初期状態の行列の要素は以下のとおりです。
 
-|   | X | Y | Z | 解説 |
-|---|---|---|---|------|
+|   | X | Y | Z | 値 |
 | X |1.0|0.0|0.0| X 軸の方向 |
 | Y |0.0|1.0|0.0| Y 軸の方向 |
 | Z |0.0|0.0|1.0| Z 軸の方向 |
@@ -70,6 +69,11 @@ Trans クラスは、幾何形状のトランスフォーメーション(変形)
 
 * `scalef = float -> nil`
   - 拡縮係数(拡大率)を設定します。
+
+* `tranform!(from_pos, from_norm, from_vx, to_pos, to_norm, to_vx) -> self`
+* `tranform!(to_pos, to_norm, to_vx) -> self`
+  - pos(位置), norm(方向), vx(X軸方向)をそれぞれ指定して、from から to に座標変換を行います。
+  - from を省略した場合、from_pos = [0, 0, 0], from_norm = [0, 0, 1], from_vx = [1, 0, 0] が用いられます。
 
 * `translate!(vec) -> self`
   - この Trans オブジェクトをベクトル vec で平行移動します。破壊的メソッドです。
