@@ -45,6 +45,6 @@ siren スクリプト: https://github.com/dyama/mruby-siren/blob/master/examples
 
 トーラス(ドーナツ状の物体)と斜めに傾いた無限平面との交線を発生させ、その線を用いて断面を張っています。
 
-siren スクリプト: https://github.com/dyama/mruby-siren/blob/master/examples/intersect-line.rb
+siren スクリプト: https://github.com/dyama/mruby-siren/blob/master/examples/intersection.rb
 
 ![](http://siren.xyz/res/intersect-line.png)
