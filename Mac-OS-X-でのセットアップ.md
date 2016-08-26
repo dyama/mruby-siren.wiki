@@ -33,14 +33,14 @@ siren のインストール:
 > vi mrbgems/default.gembox
 (vi 以外のエディタでも良いが、以下を追加)
 
- conf.gem :github => "mattn/mruby-xquote"                         
- conf.gem :github => "matsumoto-r/mruby-sleep"                    
- conf.gem :github => "iij/mruby-io"                               
- conf.gem :github => "iij/mruby-regexp-pcre"                      
- conf.gem :github => "iij/mruby-require"                          
- conf.gem :github => "iij/mruby-dir"                              
- conf.gem :github => "iij/mruby-env"                              
- conf.gem :github => "dyama/mruby-siren"
+    conf.gem :github => "mattn/mruby-xquote"                         
+    conf.gem :github => "matsumoto-r/mruby-sleep"                    
+    conf.gem :github => "iij/mruby-io"                               
+    conf.gem :github => "iij/mruby-regexp-pcre"                      
+    conf.gem :github => "iij/mruby-require"                          
+    conf.gem :github => "iij/mruby-dir"                              
+    conf.gem :github => "iij/mruby-env"                              
+    conf.gem :github => "dyama/mruby-siren"
 
 > ruby minirake all
 ( 途中でエラーで止まる。siren のソースを取得するため。)
@@ -48,9 +48,9 @@ siren のインストール:
 > vi build/mrbgems/mruby-siren/mrbgem.rake
 
 下の部分を次のように変更
- # define path  
- occlibpath = [ '/usr/local/opt/opencascade/lib' ]
- occincpath = [ '/usr/local/opt/opencascade/include/opencascade' ]
+    # define path  
+    occlibpath = [ '/usr/local/opt/opencascade/lib' ]
+    occincpath = [ '/usr/local/opt/opencascade/include/opencascade' ]
 
 > ruby minirake all
 
@@ -60,6 +60,5 @@ bin/ 以下にバイナリが生成される。
 
 - サンプルの所在:  mruby/build/mrbgems/mruby-siren/examples
 - WebGLを使った viewer の所在: mruby/build/mrbgems/mruby-siren/examples/view
-
 
 
