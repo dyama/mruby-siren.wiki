@@ -44,13 +44,17 @@ siren のインストール:
     conf.gem :github => "iij/mruby-env"                              
     conf.gem :github => "dyama/mruby-siren"
 
+
+次のコマンドは、途中でエラーで止まる。siren のソースを取得するため。
+
     > ruby minirake all
 
-( 途中でエラーで止まる。siren のソースを取得するため。)
+Open CASCADE のヘッダやライブラリの場所を指定
 
     > vi build/mrbgems/mruby-siren/mrbgem.rake
 
 下の部分を次のように変更
+
     # define path  
     occlibpath = [ '/usr/local/opt/opencascade/lib' ]
     occincpath = [ '/usr/local/opt/opencascade/include/opencascade' ]
