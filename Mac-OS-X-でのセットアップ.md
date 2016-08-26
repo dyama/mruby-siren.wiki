@@ -67,10 +67,10 @@ bin/ 以下にバイナリが生成される。
 
 # サンプル・テストなど
 - サンプルの所在:  mruby/build/mrbgems/mruby-siren/examples
-- WebGLを使った viewer の所在: mruby/build/mrbgems/mruby-siren/examples/view 
- 
-      > bin/mruby build/mrbgems/mruby-siren/examples/tree.rb 
-      > bin/mruby build/mrbgems/mruby-siren/examples/view/brep2js.rb build/mrbgems/mruby-siren/examples/tree.brep 
-      > open build/mrbgems/mruby-siren/examples/view/siren-viewer.html 
+- WebGLを使った viewer の所在: mruby/build/mrbgems/mruby-siren/examples/view  
+  
+    > bin/mruby build/mrbgems/mruby-siren/examples/tree.rb 
+    > bin/mruby build/mrbgems/mruby-siren/examples/view/brep2js.rb build/mrbgems/mruby-siren/examples/tree.brep 
+    > open build/mrbgems/mruby-siren/examples/view/siren-viewer.html 
 
 
