@@ -16,21 +16,22 @@
 ## Open CASCADE のインストール
 まずは、バックエンドの幾何ライブラリである Open CASCADE を導入
 
-> brew tap homebrew/science 
-> brew install opencascade --without-extras 
+    > brew tap homebrew/science 
+    > brew install opencascade --without-extras 
 
 --without-extras はドキュメントなどをインストールしないオプション。
 ドキュメントはオンラインで最新版が見られるので、これがお勧め。
 
 ソースコードが必要な場合、下のコマンドで展開されます。
-> brew unpack --patch opencascade
+    > brew unpack --patch opencascade
 
 ## siren のインストール
 siren のインストール:
 
-> git clone https://github.com/mruby/mruby.git
-> cd mruby
-> vi mrbgems/default.gembox
+    > git clone https://github.com/mruby/mruby.git
+    > cd mruby
+    > vi mrbgems/default.gembox
+
 (vi 以外のエディタでも良いが、以下を追加)
 
     conf.gem :github => "mattn/mruby-xquote"                         
@@ -42,17 +43,20 @@ siren のインストール:
     conf.gem :github => "iij/mruby-env"                              
     conf.gem :github => "dyama/mruby-siren"
 
-> ruby minirake all
+    > ruby minirake all
+
 ( 途中でエラーで止まる。siren のソースを取得するため。)
 
-> vi build/mrbgems/mruby-siren/mrbgem.rake
+    > vi build/mrbgems/mruby-siren/mrbgem.rake
 
 下の部分を次のように変更
     # define path  
     occlibpath = [ '/usr/local/opt/opencascade/lib' ]
     occincpath = [ '/usr/local/opt/opencascade/include/opencascade' ]
 
-> ruby minirake all
+もう一度 minirake
+
+    > ruby minirake all
 
 bin/ 以下にバイナリが生成される。
 
@@ -60,5 +64,4 @@ bin/ 以下にバイナリが生成される。
 
 - サンプルの所在:  mruby/build/mrbgems/mruby-siren/examples
 - WebGLを使った viewer の所在: mruby/build/mrbgems/mruby-siren/examples/view
-
 
