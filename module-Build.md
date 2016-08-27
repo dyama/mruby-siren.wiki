@@ -2,6 +2,8 @@
 
 Build モジュールは、 [[Shape|class-Shape]] オブジェクトを生成するためのメソッド群が用意されています。 Open CASCADE における [BRepBuilderAPI](http://dev.opencascade.org/doc/refman/html/package_brepbuilderapi.html) パッケージに相当します。
 
+このモジュールに含まれるメソッドは、[[Siren モジュール|module-Siren]] からも呼び出すことができます。
+
 ## モジュール関数
 
 * `copy(shape, copy_geom=true) -> Shape`
