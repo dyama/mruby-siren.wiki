@@ -147,8 +147,8 @@ elem.equal? box
 * `compound? -> Bool`
   - この形状が [[COMPOUND|singleton-methods-Compound]] 型の場合、真を返します。
 
-* `subshapes` -> Array
-  - この形状が内包する子を返します。
+* `subshapes -> Array`
+  - この形状が内包する子要素を配列で返します。
 
 * `vertices(filter = nil) -> Array`
   - この形状に含まれる [[VERTEX|singleton-methods-Vertex]] を返します。`explore(ShapeType::VERTEX, filter)` のエイリアスです。
