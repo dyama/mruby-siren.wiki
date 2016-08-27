@@ -27,11 +27,11 @@
   * [[Build モジュール|module-Build]]
   * [[Offset モジュール|module-Offset]]
   * [[Prim モジュール|module-Prim]]
+  * [[Heal モジュール|module-Heal]]
+  * [[IGES モジュール|module-IGES]]
+  * [[STEP モジュール|module-STEP]]
+  * [[STL モジュール|module-STL]]
 * [[GeomCurveType モジュール|module-GeomCurveType]]
-* [[Heal モジュール|module-Heal]]
-* [[IGES モジュール|module-IGES]]
-* [[STEP モジュール|module-STEP]]
-* [[STL モジュール|module-STL]]
 * [[ShapeType モジュール|module-ShapeType]]
 
 ### 既存クラスの拡張
