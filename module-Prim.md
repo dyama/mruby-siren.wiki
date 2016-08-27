@@ -2,6 +2,8 @@
 
 Prim モジュールは、プリミティブを作成するモジュール関数を提供するモジュールです。 Open CASCADE における [BRepPrimAPI](http://dev.opencascade.org/doc/refman/html/package_brepprimapi.html) パッケージに対応しています。
 
+このモジュールに含まれるメソッドは、[[Siren モジュール|module-Siren]] からも呼び出すことができます。
+
 ## モジュール関数
 
 * `box(size, pos=[0, 0, 0]) -> Shape`, `box2p(p1, p2) -> Shape`, `boxax(size, pos, dir) -> Shape`
