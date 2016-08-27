@@ -2,6 +2,8 @@
 
 STEP モジュールは、 STEP ファイルを読み書きするためのモジュール関数を提供します。Open CASCADE の TKSTEP ツールキットに相当します。
 
+このモジュールに含まれるメソッドは、[[Siren モジュール|module-Siren]] にも別名があります。
+
 ## モジュール関数
 
 * `save(shape, path) -> nil`, `write(shape, path) -> nil`
