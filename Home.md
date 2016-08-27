@@ -5,3 +5,5 @@ The following documentation is only Japanese for now. We need translators for En
 * [Official tutorial](http://siren.xyz/tutorial) … チュートリアル
 * [[Reference manual]] … リファレンス マニュアル
 * [[Sample]] … サンプル スクリプト集
+* セットアップ
+   * [[Mac-OS-X-でのセットアップ]]
