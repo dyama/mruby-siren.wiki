@@ -19,7 +19,7 @@ Siren モジュールは、siren が提供するモジュールに含まれる�
      => [Siren]
     > mybox = box [6,7,8]
      => #<Shape:0x9bc7b0 @type=SOLID>
-    > save mybox, 'mybox.brep'
+    > save_brep mybox, 'mybox.brep'
      => nil
 
 のように、すべてのモジュールのメソッドを include することができます。
