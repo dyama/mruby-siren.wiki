@@ -1,5 +1,3 @@
-# ファイル入出力
-
 [[Siren|module-Siren]] モジュールには、次のファイル入出力メソッドがあります。
 
 ## Open CASCADE BRep ファイル
