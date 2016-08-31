@@ -6,7 +6,7 @@ STEP モジュールは、 STEP ファイルを読み書きするためのモジ
 
 ## モジュール関数
 
-* `save(shape, path) -> nil`
+* `save(shape, path) -> nil` **(未実装)**
   - 指定した shape をファイルに出力します。
   - 例:
 ```
