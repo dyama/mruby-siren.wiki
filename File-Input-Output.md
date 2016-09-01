@@ -7,7 +7,7 @@
 
 `save_brep(shape, path) -> nil`
 
-指定した shape を文字列 path で指定した Open CASCADE BRep ファイルに出力します。 失敗時には例外を発生させます。
+指定した shape を文字列 path で指定した Open CASCADE BRep ファイルに出力します。 失敗時には例外が発生します。
 
 #### 例)
     mybox = Siren.box [10, 10, 10]
@@ -17,7 +17,7 @@
 
 `save_iges(shape, path) -> nil`
 
-指定した shape を文字列 path で指定した IGES ファイルに出力します。 失敗時には例外を発生させます。
+指定した shape を文字列 path で指定した IGES ファイルに出力します。 失敗時には例外が発生します。
 
 #### 例)
     mybox = Siren.box [10, 10, 10]
@@ -27,7 +27,7 @@
 
 `save_model(shape, path) -> nil`
 
-指定した shape を文字列 path で指定したファイルに出力します。ファイル形式は指定したファイルパスに含まれる拡張子により、次のように自動的に決定されます。
+指定した shape を文字列 path で指定したファイルに出力します。ファイル形式は指定したファイルパスに含まれる拡張子により、次のように自動的に決定されます。失敗時には例外が発生します。
 
 |拡張子|ファイル形式|
 |-----|-----------|
@@ -49,7 +49,7 @@
 
 `save_step(shape, path) -> nil`
 
-指定した shape を文字列 path で指定した STEP ファイルに出力します。 失敗時には例外を発生させます。
+指定した shape を文字列 path で指定した STEP ファイルに出力します。 失敗時には例外が発生します。
 
 #### 例)
     mybox = Siren.box [10, 10, 10]
@@ -59,7 +59,7 @@
 
 `save_stl(shape, path) -> nil`
 
-指定した shape を文字列 path で指定した Standard Template Library (STL) ファイルに出力します。 失敗時には例外を発生させます。
+指定した shape を文字列 path で指定した Standard Template Library (STL) ファイルに出力します。 失敗時には例外が発生します。
 
 #### 例)
     mybox = Siren.box [10, 10, 10]
@@ -72,7 +72,7 @@
 
 `load_brep(path) -> Shape`
 
-指定した文字列 path の Open CASCADE BRep ファイルを読み込み、 [[Shape|class-Shape]] オブジェクトとして返します。失敗時には例外を発生させます。
+指定した文字列 path の Open CASCADE BRep ファイルを読み込み、 [[Shape|class-Shape]] オブジェクトとして返します。失敗時には例外が発生します。
 
 #### 例)
     myshape = Siren.load_brep "myshape.brep"
