@@ -17,6 +17,20 @@ Shape オブジェクトに定義される特異メソッドは、`shapetype` �
 
 ## インスタンスメソッド
 
+----
+### 複製する
+
+    clone(copy_geom) -> Shape
+
+shape を複製したものを返します。 copy_geom が真の時、ジオメトリーも含めて複製します。
+
+#### 例)
+    mybox1 = Siren.box [10, 10, 10]
+    mybox2 = mybox1.clone
+
+#### 参照
+* [Siren#copy](https://github.com/dyama/mruby-siren/wiki/%E3%82%B7%E3%82%A7%E3%82%A4%E3%83%97%E7%94%9F%E6%88%90%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89#%E3%82%B7%E3%82%A7%E3%82%A4%E3%83%97%E3%82%92%E8%A4%87%E8%A3%BD%E3%81%99%E3%82%8B)
+----
 * `bndbox -> BndBox`
   - この形状を内包する [[BndBox|class-BndBox]] オブジェクトを返します。
 
