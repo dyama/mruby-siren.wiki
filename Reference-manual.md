@@ -25,7 +25,7 @@
 * [[Siren モジュール|module-Siren]]
   * [[Build モジュール|module-Build]]
   * [[Offset モジュール|module-Offset]]
-  * [[Prim モジュール|module-Prim]]
+  * [[プリミティブ生成メソッド]]
   * [[Heal モジュール|module-Heal]]
   * [[ファイル入出力]]
 * [[GeomCurveType モジュール|module-GeomCurveType]]
