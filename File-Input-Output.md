@@ -33,9 +33,9 @@
 
 |拡張子|ファイル形式|
 |-----|-----------|
-|.brep, .brp|Open CASCADE BRep|
-|.iges, .igs|IGES|
-|.step, .stp|STEP|
+|.brep または .brp|Open CASCADE BRep|
+|.iges または .igs|IGES|
+|.step または .stp|STEP|
 |.stl|STL|
 
 なお、拡張子は大文字・小文字を問いません。
