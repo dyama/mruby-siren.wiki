@@ -23,7 +23,6 @@
   * [[FACE 特異メソッド|singleton-methods-Face]]
   * [[SHELL 特異メソッド|singleton-methods-Shell]]
   * [[SOLID 特異メソッド|singleton-methods-Solid]]
-  * [[COMPSOLID 特異メソッド|singleton-methods-Compsolid]]
   * [[COMPOUND 特異メソッド|singleton-methods-Compound]]
 * [[Surface クラス|class-Surface]]
 * [[Trans クラス|class-Trans]]
