@@ -9,7 +9,6 @@
   * [[プリミティブ生成メソッド]]
   * [[ファイル入出力メソッド]]
   * [[オフセットシェイプ生成メソッド]]
-  * [[Heal モジュール|module-Heal]]
 * [[GeomCurveType モジュール|module-GeomCurveType]]
 * [[ShapeType モジュール|module-ShapeType]]
 
