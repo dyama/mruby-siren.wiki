@@ -90,7 +90,16 @@
 
 `load_model(path) -> Shape`
 
-指定した文字列 path のファイルを読み込み、 [[Shape|class-Shape]] オブジェクトとして返します。失敗時には例外が発生します。
+指定した文字列 path のファイルを読み込み、 [[Shape|class-Shape]] オブジェクトとして返します。ファイル形式は指定したファイルパスに含まれる拡張子により、次のように自動的に決定されます。失敗時には例外が発生します。
+
+|拡張子|ファイル形式|
+|-----|-----------|
+|.brep または .brp|Open CASCADE BRep|
+|.iges または .igs|IGES|
+|.step または .stp|STEP|
+|.stl|STL|
+
+なお、拡張子は大文字・小文字を問いません。
 
 #### 例)
     myshape = Siren.load_model "myshape.brep" # BRep ファイルを読み込む
