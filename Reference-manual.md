@@ -6,10 +6,10 @@
 
 * [[Siren モジュール|module-Siren]]
   * [[シェイプ生成メソッド]]
-  * [[Offset モジュール|module-Offset]]
   * [[プリミティブ生成メソッド]]
-  * [[Heal モジュール|module-Heal]]
   * [[ファイル入出力メソッド]]
+  * [[Offset モジュール|module-Offset]]
+  * [[Heal モジュール|module-Heal]]
 * [[GeomCurveType モジュール|module-GeomCurveType]]
 * [[ShapeType モジュール|module-ShapeType]]
 
