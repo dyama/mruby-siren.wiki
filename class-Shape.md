@@ -26,6 +26,21 @@ Shape オブジェクトに定義される特異メソッドは、`shapetype` �
 * COMPSOLID
 * COMPOUND
 
+## クラスメソッド
+----
+### シェイプタイプの文字列を取得する
+
+    typename(type) -> string
+
+シェイプタイプの文字列を取得します。
+
+#### 例)
+
+    mybox = Siren.box [10, 10, 10]
+    p mybox.shapetype # => 2
+    p Shape.typename(mybox.shapetype) # => "SOLID"
+----
+
 ## インスタンスメソッド
 
 ----
