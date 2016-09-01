@@ -37,18 +37,18 @@ shape を複製したものを返します。 copy_geom が真の時、ジオメ
 * `bndbox -> BndBox`
   - この形状を内包する [[BndBox|class-BndBox]] オブジェクトを返します。
 
-* `equal?(shape) -> bool`
-  - Open CASCADE の [TopoDS_Shape](http://dev.opencascade.org/doc/refman/html/class_topo_d_s___shape.html) のインスタンスが shape のものと同一であれば真を返します。
+* `equal?(other_shape) -> bool`, `<=>(other_shape) -> bool`
+  - Shape オブジェクトが内包している幾何形状が同一のものであれば真を返します。
 
 ```
 # 箱ソリッドを作成
-box = Prim.box [10, 10, 10]
+box = Siren.box [10, 10, 10]
 
 # 箱ソリッドをコンパウンドで包む
-comp = Build.compound [box]
+comp = [box].to_comp
 
 # コンパウンドから要素取り出し
-elem = comp.explore(ShapeType::SOLID).first
+elem = comp.solids.first
 
 # Shape オブジェクトとしては別物であるが
 elem == box
@@ -56,6 +56,10 @@ elem == box
 
 # 実態は同じものを指していることが分かる
 elem.equal? box
+ => true
+
+# 宇宙船演算子も equal? と同じ
+elem <=> box
  => true
 ```
 
