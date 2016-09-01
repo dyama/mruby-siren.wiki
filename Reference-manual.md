@@ -8,7 +8,7 @@
   * [[シェイプ生成メソッド]]
   * [[プリミティブ生成メソッド]]
   * [[ファイル入出力メソッド]]
-  * [[Offset モジュール|module-Offset]]
+  * [[オフセットシェイプ生成メソッド]]
   * [[Heal モジュール|module-Heal]]
 * [[GeomCurveType モジュール|module-GeomCurveType]]
 * [[ShapeType モジュール|module-ShapeType]]
