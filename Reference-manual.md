@@ -27,7 +27,7 @@
   * [[Offset モジュール|module-Offset]]
   * [[プリミティブ生成メソッド]]
   * [[Heal モジュール|module-Heal]]
-  * [[ファイル入出力]]
+  * [[ファイル入出力メソッド]]
 * [[GeomCurveType モジュール|module-GeomCurveType]]
 * [[ShapeType モジュール|module-ShapeType]]
 
