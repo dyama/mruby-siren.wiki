@@ -39,6 +39,7 @@ Shape オブジェクトに定義される特異メソッドは、`shapetype` �
     mybox = Siren.box [10, 10, 10]
     p mybox.shapetype # => 2
     p Shape.typename(mybox.shapetype) # => "SOLID"
+    p Shape.typename(Shape::FACE)     # => "FACE"
 ----
 
 ## インスタンスメソッド
