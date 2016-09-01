@@ -23,14 +23,11 @@
 ### モジュール
 
 * [[Siren モジュール|module-Siren]]
-  * [[BRepIO モジュール|module-BRepIO]]
   * [[Build モジュール|module-Build]]
   * [[Offset モジュール|module-Offset]]
   * [[Prim モジュール|module-Prim]]
   * [[Heal モジュール|module-Heal]]
-  * [[IGES モジュール|module-IGES]]
-  * [[STEP モジュール|module-STEP]]
-  * [[STL モジュール|module-STL]]
+  * [[ファイル入出力]]
 * [[GeomCurveType モジュール|module-GeomCurveType]]
 * [[ShapeType モジュール|module-ShapeType]]
 
