@@ -3,8 +3,13 @@
 ## Open CASCADE BRep ファイル
 
 * `save_brep(shape, path) -> nil`
+  - 指定した shape を Open CASCADE BRep ファイルに出力します。 失敗時には例外を吐きます。
 
 * `load_brep(path) -> Shape`
+  - 指定した path の Open CASCADE BRep ファイルを読み込み、 [[Shape|class-Shape]] オブジェクトとして返します。
+
+* `dump(shape) -> nil`
+  - 指定した shape を文字列として標準出力にダンプします。
 
 ## IGES ファイル
 
