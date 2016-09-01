@@ -2,6 +2,17 @@
 
 ここでは、 siren が提供するクラスとモジュールについての説明を行います。
 
+### モジュール
+
+* [[Siren モジュール|module-Siren]]
+  * [[シェイプ生成メソッド]]
+  * [[Offset モジュール|module-Offset]]
+  * [[プリミティブ生成メソッド]]
+  * [[Heal モジュール|module-Heal]]
+  * [[ファイル入出力メソッド]]
+* [[GeomCurveType モジュール|module-GeomCurveType]]
+* [[ShapeType モジュール|module-ShapeType]]
+
 ### クラス
 
 * [[BndBox クラス|class-BndBox]]
@@ -19,17 +30,6 @@
 * [[Trans クラス|class-Trans]]
 * [[Vec クラス|class-Vec]]
 * [[Filler クラス|class-Filler]]
-
-### モジュール
-
-* [[Siren モジュール|module-Siren]]
-  * [[Build モジュール|module-Build]]
-  * [[Offset モジュール|module-Offset]]
-  * [[プリミティブ生成メソッド]]
-  * [[Heal モジュール|module-Heal]]
-  * [[ファイル入出力メソッド]]
-* [[GeomCurveType モジュール|module-GeomCurveType]]
-* [[ShapeType モジュール|module-ShapeType]]
 
 ### 既存クラスの拡張
 
