@@ -61,8 +61,7 @@
 
 指定した shape を文字列 path で指定した Standard Template Library (STL) ファイルに出力します。 失敗時には例外を発生させます。
 
-例)
-
+#### 例)
     mybox = Siren.box [10, 10, 10]
     Siren.save_stl mybox, "mybox.stl"
 ----
@@ -75,6 +74,8 @@
 
 指定した文字列 path の Open CASCADE BRep ファイルを読み込み、 [[Shape|class-Shape]] オブジェクトとして返します。失敗時には例外を発生させます。
 
+#### 例)
+    myshape = Siren.load_brep "myshape.brep"
 ----
 ### IGES ファイルを読み込む
 
