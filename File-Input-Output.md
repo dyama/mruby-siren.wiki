@@ -1,6 +1,6 @@
 [[Siren|module-Siren]] モジュールには、次のファイル入出力メソッドがあります。
 
-## ファイルに Shape を書き出す
+## Shape をファイルに書き出す
 
 ----
 ### Open CASCADE BRep ファイルに保存する
@@ -25,8 +25,29 @@
     mybox = Siren.box [10, 10, 10]
     Siren.save_iges mybox, "mybox.brep"
 ----
-#### `save_model(shape, path) -> nil`
+### ファイルに保存する
 
+`save_model(shape, path) -> nil`
+
+指定した shape を文字列 path で指定したファイルに出力します。ファイル形式は拡張子より、次のように自動判別します。
+
+|拡張子|ファイル形式|
+|-----|-----------|
+|.brep, .brp|Open CASCADE BRep|
+|.iges, .igs|IGES|
+|.step, .stp|STEP|
+|.stl|STL|
+
+拡張子の大文字・小文字は区別しません。
+
+例)
+
+    mybox = Siren.box [10, 10, 10]
+    Siren.save_model mybox, "mybox.brep" # BRep ファイルとして保存
+    Siren.save_model mybox, "mybox.iges" # IGES ファイルとして保存
+    Siren.save_model mybox, "mybox.step" # STEP ファイルとして保存
+    Siren.save_model mybox, "mybox.stl"  # STL ファイルとして保存
+----
 #### `save_step(shape, path) -> nil`
 
 #### `save_stl(shape, path) -> nil`
