@@ -15,6 +15,17 @@ Shape オブジェクトに定義される特異メソッドは、`shapetype` �
 * [[COMPSOLID|singleton-methods-Compsolid]]
 * [[COMPOUND|singleton-methods-Compound]]
 
+## 定数
+
+* VERTEX
+* EDGE
+* WIRE
+* FACE
+* SHELL
+* SOLID
+* COMPSOLID
+* COMPOUND
+
 ## インスタンスメソッド
 
 ----
