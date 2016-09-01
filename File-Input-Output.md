@@ -9,8 +9,7 @@
 
 指定した shape を文字列 path で指定した Open CASCADE BRep ファイルに出力します。 失敗時には例外を発生させます。
 
-例)
-
+#### 例)
     mybox = Siren.box [10, 10, 10]
     Siren.save_brep mybox, "mybox.brep"
 ----
@@ -20,8 +19,7 @@
 
 指定した shape を文字列 path で指定した IGES ファイルに出力します。 失敗時には例外を発生させます。
 
-例)
-
+#### 例)
     mybox = Siren.box [10, 10, 10]
     Siren.save_iges mybox, "mybox.iges"
 ----
@@ -40,24 +38,26 @@
 
 なお、拡張子は大文字・小文字を問いません。
 
-例)
-
+#### 例)
     mybox = Siren.box [10, 10, 10]
     Siren.save_model mybox, "mybox.brep" # BRep ファイルとして保存
     Siren.save_model mybox, "mybox.iges" # IGES ファイルとして保存
     Siren.save_model mybox, "mybox.step" # STEP ファイルとして保存
     Siren.save_model mybox, "mybox.stl"  # STL ファイルとして保存
 ----
-#### `save_step(shape, path) -> nil`
+#### STEP ファイルに保存する
+
+`save_step(shape, path) -> nil`
 
 指定した shape を文字列 path で指定した STEP ファイルに出力します。 失敗時には例外を発生させます。
 
-例)
-
+#### 例)
     mybox = Siren.box [10, 10, 10]
     Siren.save_step mybox, "mybox.step"
 ----
-#### `save_stl(shape, path) -> nil`
+#### STL ファイルに保存する
+
+`save_stl(shape, path) -> nil`
 
 指定した shape を文字列 path で指定した Standard Template Library (STL) ファイルに出力します。 失敗時には例外を発生させます。
 
