@@ -45,7 +45,7 @@
     Siren.save_model mybox, "mybox.step" # STEP ファイルとして保存
     Siren.save_model mybox, "mybox.stl"  # STL ファイルとして保存
 ----
-#### STEP ファイルに保存する
+### STEP ファイルに保存する
 
 `save_step(shape, path) -> nil`
 
@@ -55,7 +55,7 @@
     mybox = Siren.box [10, 10, 10]
     Siren.save_step mybox, "mybox.step"
 ----
-#### STL ファイルに保存する
+### STL ファイルに保存する
 
 `save_stl(shape, path) -> nil`
 
@@ -68,17 +68,34 @@
 ----
 ## ファイルから Shape を読み込む
 
-#### `load_brep(path) -> Shape`
+----
+### BRep ファイルを読み込む
+
+`load_brep(path) -> Shape`
+
 指定した文字列 path の Open CASCADE BRep ファイルを読み込み、 [[Shape|class-Shape]] オブジェクトとして返します。失敗時には例外を発生させます。
 
-#### `load_iges(path) -> Shape`
+----
+### IGES ファイルを読み込む
 
-#### `load_model(path) -> Shape`
+`load_iges(path) -> Shape`
 
-#### `load_step(path) -> Shape`
+----
+### ファイルを読み込む
 
-#### `load_stl(path) -> Shape`
+`load_model(path) -> Shape`
 
+----
+### STEP ファイルを読み込む
+
+`load_step(path) -> Shape`
+
+----
+### STL ファイルを読み込む
+
+`load_stl(path) -> Shape`
+
+----
 ## その他
 
 #### `dump(shape) -> nil`
