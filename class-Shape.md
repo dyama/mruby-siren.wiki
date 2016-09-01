@@ -173,3 +173,10 @@ elem.equal? box
 
 * `compounds(filter = nil) -> Array`
   - この形状に含まれる [[COMPOUND|singleton-methods-Compound]] を返します。`explore(ShapeType::COMPOUND, filter)` のエイリアスです。
+
+* `outerwire(tolerance=1.0e-1) -> Shape`
+  - シェイプの外周線を取得し、[[Shape|class-Shape]] 型のワイヤーまたはコンパウンドとして返します。 外周線として使われていないエッジは、このメソッドにより取り除かれます。
+  - シェイプが ShapeType::FACE だった場合、第2引数のトレランスは用いられません。 ShapeType::SHELL や SOLID, COMPOUND のような複合サーフェスだった場合にのみ、トレランスの値が作用します。
+
+* `fix() -> Shape`
+  - シェイプの形状を修復して返します。
