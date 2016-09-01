@@ -81,21 +81,40 @@
 
 `load_iges(path) -> Shape`
 
+指定した文字列 path の IGES ファイルを読み込み、 [[Shape|class-Shape]] オブジェクトとして返します。失敗時には例外が発生します。
+
+#### 例)
+    myshape = Siren.load_iges "myshape.iges"
 ----
 ### ファイルを読み込む
 
 `load_model(path) -> Shape`
 
+指定した文字列 path のファイルを読み込み、 [[Shape|class-Shape]] オブジェクトとして返します。失敗時には例外が発生します。
+
+#### 例)
+    myshape = Siren.load_model "myshape.brep" # BRep ファイルを読み込む
+    myshape = Siren.load_model "myshape.iges" # IGES ファイルを読み込む
+    myshape = Siren.load_model "myshape.step" # STEP ファイルを読み込む
+    myshape = Siren.load_model "myshape.stl"  # STL ファイルを読み込む
 ----
 ### STEP ファイルを読み込む
 
 `load_step(path) -> Shape`
 
+指定した文字列 path の STEP ファイルを読み込み、 [[Shape|class-Shape]] オブジェクトとして返します。失敗時には例外が発生します。
+
+#### 例)
+    myshape = Siren.load_step "myshape.step"
 ----
 ### STL ファイルを読み込む
 
 `load_stl(path) -> Shape`
 
+指定した文字列 path の STL ファイルを読み込み、 [[Shape|class-Shape]] オブジェクトとして返します。失敗時には例外が発生します。
+
+#### 例)
+    myshape = Siren.load_stl "myshape.stl"
 ----
 ## その他
 
