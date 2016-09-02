@@ -56,8 +56,8 @@ Open CASCADE のヘッダやライブラリの場所を指定
 下の部分を次のように変更
 
     # define path  
-    occlibpath = [ '/usr/local/opt/opencascade/lib' ]
-    occincpath = [ '/usr/local/opt/opencascade/include/opencascade' ]
+    occt_libpaths = [ '/usr/local/opt/opencascade/lib' ]
+    occt_incpaths = [ '/usr/local/opt/opencascade/include/opencascade' ]
 
 もう一度 minirake
 
