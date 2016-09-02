@@ -34,14 +34,8 @@ siren のインストール:
     > vi mrbgems/default.gembox
 
 (vi 以外のエディタでも良いが、以下を追加)
-
-    conf.gem :github => "mattn/mruby-xquote"                         
-    conf.gem :github => "matsumoto-r/mruby-sleep"                    
-    conf.gem :github => "iij/mruby-io"                               
-    conf.gem :github => "iij/mruby-regexp-pcre"                      
-    conf.gem :github => "iij/mruby-require"                          
-    conf.gem :github => "iij/mruby-dir"                              
-    conf.gem :github => "iij/mruby-env"                              
+             
+    conf.gem :github => "iij/mruby-io"                        
     conf.gem :github => "dyama/mruby-siren"
 
 
