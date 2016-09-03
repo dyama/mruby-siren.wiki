@@ -4,7 +4,7 @@
 - OS 10.11.6
 - Xcode 7.3.1
 - Open CASCADE 7.0.0
-- siren (github 25 Aug. 2016版)
+- siren (github 3 Sep. 2016版)
 
 # 準備
 - Xcode のインストール: AppStore から
@@ -39,23 +39,14 @@ siren のインストール:
     conf.gem :github => "dyama/mruby-siren"
 
 
-次のコマンドは、途中でエラーで止まる。siren のソースを取得するため。
+minirake で build
 
     > ruby minirake all
 
-Open CASCADE のヘッダやライブラリの場所を指定
-
-    > vi build/mrbgems/mruby-siren/mrbgem.rake
-
-下の部分を次のように変更
-
-    # define path  
-    occt_libpaths = [ '/usr/local/opt/opencascade/lib' ]
-    occt_incpaths = [ '/usr/local/opt/opencascade/include/opencascade' ]
-
-もう一度 minirake
-
-    > ruby minirake all
+もし途中でエラーで止まる時は、
+build/mrbgems/mruby-siren/mrbgem.rake を開き、
+Open CASCADE のヘッダやライブラリの場所の指定が正しいか確認。
+(デフォルトのままであれば不要のはず)
 
 bin/ 以下にバイナリが生成される。
 
@@ -67,4 +58,5 @@ bin/ 以下にバイナリが生成される。
     > bin/mruby build/mrbgems/mruby-siren/examples/view/brep2js.rb build/mrbgems/mruby-siren/examples/tree.brep 
     > open build/mrbgems/mruby-siren/examples/view/siren-viewer.html 
 
+# その他
 
