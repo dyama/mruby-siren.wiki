@@ -77,11 +77,22 @@ mrb_value siren_topalgo_test(mrb_state* mrb, mrb_value self)
 }
 ```
 
-上記の関数は、Ruby の Nil オブジェクトを返します。
+上記の関数は、例として Ruby の Nil オブジェクトを返します。
 
 ### 3. メソッドとして登録
 
+topalgo.cpp の `siren_topalgo_install` 関数を見つけ、
 
+```
+mrb_define_class_method(mrb, rclass, "test", siren_topalgo_test, MRB_ARGS_REQ(1));
+mrb_define_method(mrb, rclass, "test", siren_topalgo_test, MRB_ARGS_REQ(1));
+```
+
+のように2行追加します。
+
+1つめは `Siren.test` という記法で呼び出すための宣言です。2つめは、`include Siren` した後に `test` だけを記述して呼び出せるようにするためのものです。
+
+第1、第2引数は変更する必要はありません。第3引数は、実際に Ruby から呼び出されるメソッド名の文字列、第4引数は前項で定義した関数のアドレス、第5引数はこのメソッドが必要としている引数の必要数・オプション数です(ただし mruby 側の実装では、まだこの値は引数チェックに使われていないと思います。不整合があっても動きます)。近隣のコードを参考にしてください。
 
 ## Shape モジュールにメソッドを追加する
 
