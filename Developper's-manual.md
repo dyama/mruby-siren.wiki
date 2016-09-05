@@ -94,5 +94,21 @@ mrb_define_method(mrb, rclass, "test", siren_topalgo_test, MRB_ARGS_REQ(1));
 
 第1、第2引数は変更する必要はありません。第3引数は、実際に Ruby から呼び出されるメソッド名の文字列、第4引数は前項で定義した関数のアドレス、第5引数はこのメソッドが必要としている引数の必要数・オプション数です(ただし mruby 側の実装では、まだこの値は引数チェックに使われていないと思います。不整合があっても動きます)。近隣のコードを参考にしてください。
 
+### 3. ビルド、実行
+
+mruby ディレクトリに移動して、`make` または `ruby minirake` します。ビルドが完了したら、`bin/mirb` または `bin/mruby script.rb` を実行します。
+
+### 4. デバッグ
+
+C/C++ コード部のデバッグには、GDB を用います。(cgdb も使えます)
+
+```
+$ gdb bin/mruby
+gdb> r script.rb
+...
+```
+
+参考: http://uguisu.skr.jp/Windows/gdb.html
+
 ## Shape モジュールにメソッドを追加する
 
