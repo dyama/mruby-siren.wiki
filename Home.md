@@ -8,3 +8,4 @@ The following documentation is only Japanese for now. We need translators for En
 * セットアップ
    * [Windows, Linux でのセットアップ](http://siren.xyz/setup/)
    * [[Mac-OS-X-でのセットアップ]]
+* [[Developper's manual]] … siren 開発者向けマニュアル
