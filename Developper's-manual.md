@@ -68,10 +68,12 @@ OCCT の呼び出しを行う以上、関数内では C++ を用いています�
 
 3. topalogo.cpp に、関数の実体を追加します。
 
-    mrb_value siren_topalgo_test(mrb_state* mrb, mrb_value self)
-    {
-      return mrb_nil_value();
-    }
+```
+mrb_value siren_topalgo_test(mrb_state* mrb, mrb_value self)
+{
+  return mrb_nil_value();
+}
+```
 
 上記の関数は、Ruby の Nil オブジェクトを返します。
 
