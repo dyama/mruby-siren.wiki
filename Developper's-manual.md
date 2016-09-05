@@ -64,7 +64,9 @@ OCCT の呼び出しを行う以上、関数内では C++ を用いています�
 
 2. OCCT のヘッダーファイルが必要な場合は、ヘッダー内に追記します。
 
-    #include <TopoDS_Shape.hxx>
+```
+#include <TopoDS_Shape.hxx>
+```
 
 3. topalogo.cpp に、関数の実体を追加します。
 
