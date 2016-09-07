@@ -17,7 +17,7 @@
   * [[ファイル入出力メソッド]]
   * [[オフセットシェイプ生成メソッド]]
 
-### クラス
+### 基本クラス
 
 * [[Siren::BndBox クラス|class-BndBox]]
 * [[Siren::Curve クラス|class-Curve]]
@@ -32,6 +32,9 @@
 * [[Siren::Surface クラス|class-Surface]]
 * [[Siren::Trans クラス|class-Trans]]
 * [[Siren::Vec クラス|class-Vec]]
+
+### API クラス
+
 * [[Siren::Filler クラス|class-Filler]]
 
 ### Ruby 提供クラスの拡張
