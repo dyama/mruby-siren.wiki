@@ -1,6 +1,5 @@
 ## 要約
-
-`Shape#shapetype` が `ShapeType::FACE` の Shape オブジェクトを FACE と呼び、次の特異メソッドを含みます。
+[[Siren|module-Siren]]::[[Shape|class-Shape]] 型のオブジェクトのうち、[[Siren|module-Siren]]::[[Shape|class-Shape]].shapetype が [[Siren|module-Siren]]::[[Shape|class-Shape]]::FACE のものは、次の特異メソッドを持ちます。FACE とは、平面を含む3次元曲面を表わすオブジェクトです。
 
 ## 特異メソッド
 
