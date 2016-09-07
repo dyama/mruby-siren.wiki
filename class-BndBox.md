@@ -73,8 +73,8 @@ BndBox は、 `Shape#bndbox` で**取得した時点での**形状の大きさ�
     # box の現在のバウンダリーボックスを取得
     bnd = box.bndbox
     
-    # 元の形状を2倍にする
-    box.scale! [], 2
+    # 元の形状を原点を中心に2倍に拡大する
+    box.scale! [0, 0, 0], 2
     
     # bnd は2倍にする前の値を保持
     p bnd
@@ -82,7 +82,7 @@ BndBox は、 `Shape#bndbox` で**取得した時点での**形状の大きさ�
         xmin=-0.000000, ymin=-0.000000, zmin=-0.000000,
         xmax=10.000000, ymax=10.000000, zmax=10.000000>
     
-    # box.bndbox で再アクセスすると変更されていることが分かる
+    # box.bndbox で再取得すると変更されていることが分かる
     p box.bndbox
      => #<BndBox:0x2755ca8
         xmin=-0.000000, ymin=-0.000000, zmin=-0.000000,
