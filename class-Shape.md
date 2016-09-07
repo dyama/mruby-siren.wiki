@@ -6,14 +6,14 @@
 
 Shape オブジェクトに定義される特異メソッドは、`shapetype` のタイプに依存します。詳しくは次のページを参照してください。
 
-* [[VERETEX|singleton-methods-Vertex]]
-* [[EDGE|singleton-methods-Edge]]
-* [[WIRE|singleton-methods-Wire]]
-* [[FACE|singleton-methods-Face]]
-* [[SHELL|singleton-methods-Shell]]
-* [[SOLID|singleton-methods-Solid]]
-* [[COMPSOLID|singleton-methods-Compsolid]]
-* [[COMPOUND|singleton-methods-Compound]]
+* [[VERETEX 特異メソッｄ|singleton-methods-Vertex]]
+* [[EDGE 特異メソッｄ|singleton-methods-Edge]]
+* [[WIRE 特異メソッｄ|singleton-methods-Wire]]
+* [[FACE 特異メソッｄ|singleton-methods-Face]]
+* [[SHELL 特異メソッｄ|singleton-methods-Shell]]
+* [[SOLID 特異メソッｄ|singleton-methods-Solid]]
+* [[COMPSOLID 特異メソッｄ|singleton-methods-Compsolid]]
+* [[COMPOUND 特異メソッｄ|singleton-methods-Compound]]
 
 ## 定数
 
