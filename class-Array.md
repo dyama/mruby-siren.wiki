@@ -1,6 +1,6 @@
 ## 要約
 
-siren では、 Ruby の組み込みクラス [Array](http://docs.ruby-lang.org/ja/1.9.3/class/Array.html) (配列)クラスを用いて、3次元座標値の集合(XYZ値)として扱います。そのため、通常の Array クラスを拡張したいくつかのメソッドが準備されています。ここでは、 siren 独自の追加機能のみを掲載しています。
+siren では、 配列を表す Ruby の組み込みクラス [Array](http://docs.ruby-lang.org/ja/1.9.3/class/Array.html) クラスを拡張して、3次元座標値の集合(XYZ値)としても扱えるようになっています。ここでは、 siren 独自の拡張機能のみを掲載しています。
 
 ## 特異メソッド
 
