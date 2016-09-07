@@ -1,6 +1,6 @@
 ## 要約
 
-[[Siren|module-Siren]]::[[Shape|class-Shape]] 型のオブジェクトのうち、`shapetype` が [[Siren|module-Siren]]::[[Shape|class-Shape]]::VERETEX のものは、次の特異メソッドを持ちます。VERTEX とは、3次元の点を表わすオブジェクトです。
+[[Siren|module-Siren]]::[[Shape|class-Shape]] 型のオブジェクトのうち、[[Siren|module-Siren]]::[[Shape|class-Shape]]#shapetype が [[Siren|module-Siren]]::[[Shape|class-Shape]]::VERETEX のものは、次の特異メソッドを持ちます。VERTEX とは、3次元の点を表わすオブジェクトです。
 
 ## 特異メソッド
 
