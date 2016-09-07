@@ -2,6 +2,10 @@
 
 [[Siren|module-Siren]]::[[Vec|class-Vec]] は、ベクトルを扱うためのクラスです。これは Open CASCADE の gp_Vec クラスの機能をラッピングしたクラスであり、Ruby の Vector クラスとは別のものです。 Open CASCADE の [gp_Vec](http://dev.opencascade.org/doc/refman/html/classgp___vec.html) クラスに相当するものです。
 
+### Vec の特性
+
+* Array を引数に取るメソッドに渡すと、暗黙の型変換により配列として扱われます。
+
 ## 特異メソッド
 
 ----
