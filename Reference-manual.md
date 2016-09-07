@@ -39,5 +39,5 @@
 
 ### Ruby 提供クラスの拡張
 
-* [[Array クラス|class-Array]]
-* [[float クラス|class-Float]]
+* [[Array クラス拡張|class-Array]]
+* [[Float クラス拡張|class-Float]]
