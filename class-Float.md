@@ -1,6 +1,6 @@
 ## 要約
 
-siren では、 配列を表す Ruby の組み込みクラス [Float](http://docs.ruby-lang.org/ja/1.9.3/class/Float.html) クラスを拡張して、2次元幾何演算処理に便利なメソッドを提供しています。ここでは、 siren 独自の拡張機能のみを掲載しています。
+siren では、 配列を表す Ruby の組み込みクラス [Float](http://docs.ruby-lang.org/ja/1.9.3/class/Float.html) クラスを拡張して、幾何演算処理に便利なメソッドを提供しています。ここでは、 siren 独自の拡張機能のみを掲載しています。
 
 ## インスタンスメソッド
 
