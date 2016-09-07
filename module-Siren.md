@@ -11,7 +11,7 @@ Siren モジュールは、siren が提供する機能をまとめたモジュ�
   * [[ファイル入出力メソッド]]
   * [[オフセットシェイプ生成メソッド]]
 
-### クラス
+### 基本クラス
 
 * [[Siren::BndBox クラス|class-BndBox]]
 * [[Siren::Curve クラス|class-Curve]]
@@ -26,5 +26,7 @@ Siren モジュールは、siren が提供する機能をまとめたモジュ�
 * [[Siren::Surface クラス|class-Surface]]
 * [[Siren::Trans クラス|class-Trans]]
 * [[Siren::Vec クラス|class-Vec]]
-* [[Siren::Filler クラス|class-Filler]]
 
+### API クラス
+
+* [[Siren::Filler クラス|class-Filler]]
