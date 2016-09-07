@@ -2,6 +2,8 @@
 
 [[Siren|module-Siren]]::[[Shape|class-Shape]] 型のオブジェクトのうち、[[Siren|module-Siren]]::[[Shape|class-Shape]].shapetype が [[Siren|module-Siren]]::[[Shape|class-Shape]]::EDGE のものは、次の特異メソッドを持ちます。EDGE とは、直線を含む3次元曲線を表わすオブジェクトです。
 
+FACE には「閉じた WIRE」の外周線を持つ有限曲面と、外周線を持たない無限曲面の2つの状態があります。
+
 ## 特異メソッド
 
 * `sp -> [x, y, z]`
