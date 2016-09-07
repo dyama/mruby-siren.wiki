@@ -1,6 +1,6 @@
 ## 要約
 
-バーテックスは、点形状を表す [[Siren|module-Siren]]::[[Shape|class-Shape]] 型のオブジェクトです。
+[[Siren|module-Siren]]::[[Shape|class-Shape]] 型のオブジェクトのうち、`shapetype` が [[Siren|module-Siren]]::[[Shape|class-Shape]]::VERETEX のものは、次の特異メソッドを持ちます。VERTEX とは、3次元の点を表わすオブジェクトです。
 
 ## 特異メソッド
 
@@ -10,7 +10,7 @@
     xyz -> [x, y, z]
     to_a -> [x, y, z]
 
-バーテックスの3次元座標値を配列として返します。
+VERTEX の3次元座標値を配列として返します。
 
 #### 例)
     point = Siren.vertex [1, 2, 3]
