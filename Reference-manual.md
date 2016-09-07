@@ -27,7 +27,7 @@
 * [[Vec クラス|class-Vec]]
 * [[Filler クラス|class-Filler]]
 
-### 既存クラスの拡張
+### Ruby 提供クラスの拡張
 
 * [[Array クラス|class-Array]]
 * [[float クラス|class-Float]]
