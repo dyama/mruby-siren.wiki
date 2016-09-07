@@ -1,6 +1,6 @@
 ## 要約
 
-ベクトルを扱うためのクラスです。これは Open CASCADE の gp_Vec クラスの機能をラッピングしたクラスであり、Ruby の Vector クラスとは別のものです。 Open CASCADE の [gp_Vec](http://dev.opencascade.org/doc/refman/html/classgp___vec.html) クラスに相当するものです。
+[[Siren|module-Siren]]::[[Vec|class-Vec]] は、ベクトルを扱うためのクラスです。これは Open CASCADE の gp_Vec クラスの機能をラッピングしたクラスであり、Ruby の Vector クラスとは別のものです。 Open CASCADE の [gp_Vec](http://dev.opencascade.org/doc/refman/html/classgp___vec.html) クラスに相当するものです。
 
 ## 特異メソッド
 
