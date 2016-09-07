@@ -2,6 +2,12 @@
 
 ここでは、 siren が提供するクラスとモジュールについての説明を行います。
 
+## 要約
+
+* Ruby の挙動と実装は、mruby によって提供されています。現在の mruby は、Ruby 1.9 の記法をサポートしています。Ruby の記法に関する情報は、[Ruby リファレンスマニュアル](http://docs.ruby-lang.org/ja/1.9.3/doc/index.html)を参照してください。
+
+## 目次
+
 ### モジュール
 
 * [[Siren モジュール|module-Siren]]
