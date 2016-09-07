@@ -1,7 +1,7 @@
 ## 要約
 
-Wire 型の Shape オブジェクトでは、複数の Edge 型の Shape オブジェクトを内包しており、それぞれの Edge が一筆書きに連結していることを保証します。 Wire に含まれる Edge はばらばらで存在することはありません。
-また、 Wire は Edge の連結状態(トポロジー)を保持しているオブジェクトですので、それ自体には幾何情報(ジオメトリー)は存在しません。幾何情報は Wire に含まれる各々の Edge に定義されています。
+[[Siren|module-Siren]]::[[Shape|class-Shape]] 型のオブジェクトのうち、[[Siren|module-Siren]]::[[Shape|class-Shape]].shapetype が [[Siren|module-Siren]]::[[Shape|class-Shape]]::WIRE のものは、次の特異メソッドを持ちます。WIRE とは、1つ以上の EDGE 群が連結している状態を表すオブジェクトです。WIRE に含まれる EDGE は、ばらばらに離れたり、枝分かれした状態では存在しません。必ず1本のつながりとなった状態になります。
+
 
 ## 特異メソッド
 
