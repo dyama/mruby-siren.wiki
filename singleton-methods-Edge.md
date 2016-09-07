@@ -1,5 +1,7 @@
 ## 要約
 
+[[Siren|module-Siren]]::[[Shape|class-Shape]] 型のオブジェクトのうち、[[Siren|module-Siren]]::[[Shape|class-Shape]].shapetype が [[Siren|module-Siren]]::[[Shape|class-Shape]]::EDGE のものは、次の特異メソッドを持ちます。EDGE とは、直線を含む3次元曲線を表わすオブジェクトです。
+
 ## 特異メソッド
 
 * `sp -> [x, y, z]`
