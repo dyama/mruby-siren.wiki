@@ -1,6 +1,6 @@
 ## 要約
 
-バーテックスは、点形状を表す [[Shape|class-Shape]] 型のオブジェクトです。
+バーテックスは、点形状を表す [[Siren|module-Siren]]::[[Shape|class-Shape]] 型のオブジェクトです。
 
 ## 特異メソッド
 
