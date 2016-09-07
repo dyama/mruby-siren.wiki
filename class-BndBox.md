@@ -1,6 +1,6 @@
 ## 要約
 
-[[BndBox|class-BndBox]] クラスは、 X, Y, Z 軸それぞれの方向に大きさを持つ直方体の入れ物のようなものです。形状が存在している空間を概略的に表すために用います。 Open CASCADE における [Bnd_Box](http://dev.opencascade.org/doc/refman/html/class_bnd___box.html) クラスに相当します。
+[[Siren|module-Siren]]::[[BndBox|class-BndBox]] クラスは、 X, Y, Z 軸それぞれの方向に大きさを持つ直方体の入れ物のようなものです。形状が存在している空間を概略的に表すために用います。 Open CASCADE における [Bnd_Box](http://dev.opencascade.org/doc/refman/html/class_bnd___box.html) クラスに相当します。
 
 ![](http://siren.xyz/res/bndbox.png)
 
