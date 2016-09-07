@@ -57,7 +57,7 @@ Vec オブジェクトを作成します。 引数を省略すると、 要素 `
 
 #### 例)
     vec1 = Siren::Vec.xyz # => [1, 1, 1]
-    uvec = Siren::Vec.xyz.normal # => 
+    uvec = Siren::Vec.xyz.normal # => #<Vec:0x2c020b0 @x=0.577350, @y=0.577350, @z=0.577350>
 ----
 
 ## インスタンスメソッド
