@@ -15,7 +15,7 @@ FACE には「閉じた WIRE」の外周線を持つ有限曲面と、外周線�
 * `split(wire) -> [face, ...]`
   - 指定された面上線 wire で曲面を分割したものを返します。
 
-* `triangle(liner_deflection, angle) -> Shape`
+* `triangle(liner_deflection, angle) -> Array`
   - 曲面を3角形頂点座標のリストに変換します。
     - liner_deflection : 曲面の歪み量
     - angle : 角度
