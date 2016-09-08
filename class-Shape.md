@@ -61,6 +61,67 @@ shape を複製したものを返します。 copy_geom が真の時、ジオメ
 * [Siren#copy](https://github.com/dyama/mruby-siren/wiki/%E3%82%B7%E3%82%A7%E3%82%A4%E3%83%97%E7%94%9F%E6%88%90%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89#%E3%82%B7%E3%82%A7%E3%82%A4%E3%83%97%E3%82%92%E8%A4%87%E8%A3%BD%E3%81%99%E3%82%8B)
 
 ----
+### 入れ子関係を配列にして返す
+
+    to_a -> Array
+
+内包するコンパウンドの入れ子関係を配列の入れ子にしたものを生成して返します。
+
+#### 例)
+
+```
+include Siren
+
+# 複雑な構造を持つコンパウンド
+comp1 = [box, box].to_comp
+comp2 = [box, sphere].to_comp
+comp3 = [box].to_comp
+comp4 = [comp1, comp2].to_comp
+comp = [comp3, comp4, box].to_comp
+
+comp.dump_tree do |depth, shape|
+  shape.solid?
+end
+# =>
+# COMPOUND:0xB91E92
+#   COMPOUND:0xB839E2
+#     SOLID:0xB80A52
+#   COMPOUND:0xB83A82
+#     COMPOUND:0xB87E72
+#       SOLID:0xB93982
+#       SOLID:0xB935C2
+#     COMPOUND:0xB8BEC2
+#       SOLID:0xB87F12
+#       SOLID:0xB8BF12
+#   SOLID:0xB83B52
+
+p comp.to_a
+# =>
+# [
+#   [
+#     #<Shape:0x239cbc0 @type=SOLID>
+#   ],
+#   [
+#     [
+#       #<Shape:0x239c9b0 @type=SOLID>,
+#       #<Shape:0x239c980 @type=SOLID>
+#     ],
+#     [
+#       #<Shape:0x239c890 @type=SOLID>,
+#       #<Shape:0x239c860 @type=SOLID>
+#     ]
+#   ],
+#   #<Shape:0x239ccb0 @type=SOLID>
+# ]
+```
+
+
+#### 参照
+
+* [Siren#copy](https://github.com/dyama/mruby-siren/wiki/%E3%82%B7%E3%82%A7%E3%82%A4%E3%83%97%E7%94%9F%E6%88%90%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89#%E3%82%B7%E3%82%A7%E3%82%A4%E3%83%97%E3%82%92%E8%A4%87%E8%A3%BD%E3%81%99%E3%82%8B)
+
+----
+
 * `bndbox -> BndBox`
   - この形状を内包する [[BndBox|class-BndBox]] オブジェクトを返します。
 
