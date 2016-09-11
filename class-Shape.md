@@ -39,7 +39,7 @@ Shape オブジェクトに定義される特異メソッドは、`shapetype` �
     mybox = Siren.box [10, 10, 10]
     p mybox.shapetype # => 2
     p Shape.typename(mybox.shapetype) # => "SOLID"
-    p Shape.typename(Shape::FACE)     # => "FACE"
+    p Shape.typename(Siren::Shape::FACE)     # => "FACE"
 ----
 
 ## インスタンスメソッド
@@ -156,8 +156,8 @@ elem <=> box
   - 例:
 
 ```
-    box = Prim::box [5, 2, 2]
-    box.explore(ShapeType::FACE) do |face|
+    box = Sirenbox [5, 2, 2]
+    box.explore(Siren::Shape::FACE) do |face|
       p face
     end
 ```
@@ -209,7 +209,7 @@ elem <=> box
   - 拡大縮小します。破壊的なメソッドです。op には拡大縮小の原点、factor には倍率を指定します。
 
 * `shapetype -> Integer`
-  - タイプを返します。(to be [[ShapeType|module-ShapeType]])
+  - タイプを返します。
 
 * `section(other) -> Shape`
   - other との交点または交線を返します。
@@ -260,32 +260,32 @@ elem <=> box
   - この形状が内包する子要素を配列で返します。
 
 * `vertices(filter = nil) -> Array`
-  - この形状に含まれる [[VERTEX|singleton-methods-Vertex]] を返します。`explore(ShapeType::VERTEX, filter)` のエイリアスです。
+  - この形状に含まれる [[VERTEX|singleton-methods-Vertex]] を返します。`explore(Siren::Shape::VERTEX, filter)` のエイリアスです。
 
 * `edges(filter = nil) -> Array`
-  - この形状に含まれる [[EDGE|singleton-methods-Edge]] を返します。`explore(ShapeType::EDGE, filter)` のエイリアスです。
+  - この形状に含まれる [[EDGE|singleton-methods-Edge]] を返します。`explore(Siren::Shape::EDGE, filter)` のエイリアスです。
 
 * `wires(filter = nil) -> Array`
-  - この形状に含まれる [[WIRE|singleton-methods-Wire]] を返します。`explore(ShapeType::WIRE, filter)` のエイリアスです。
+  - この形状に含まれる [[WIRE|singleton-methods-Wire]] を返します。`explore(Siren::Shape::WIRE, filter)` のエイリアスです。
 
 * `faces(filter = nil) -> Array`
-  - この形状に含まれる [[FACE|singleton-methods-Face]] を返します。`explore(ShapeType::FACE, filter)` のエイリアスです。
+  - この形状に含まれる [[FACE|singleton-methods-Face]] を返します。`explore(Siren::Shape::FACE, filter)` のエイリアスです。
 
 * `shells(filter = nil) -> Array`
-  - この形状に含まれる [[SHELL|singleton-methods-Shell]] を返します。`explore(ShapeType::SHELL, filter)` のエイリアスです。
+  - この形状に含まれる [[SHELL|singleton-methods-Shell]] を返します。`explore(Siren::Shape::SHELL, filter)` のエイリアスです。
 
 * `solids(filter = nil) -> Array`
-  - この形状に含まれる [[SOLID|singleton-methods-Solid]] を返します。`explore(ShapeType::SOLID, filter)` のエイリアスです。
+  - この形状に含まれる [[SOLID|singleton-methods-Solid]] を返します。`explore(Siren::Shape::SOLID, filter)` のエイリアスです。
 
 * `compsolids(filter = nil) -> Array`
-  - この形状に含まれる [[COMPSOLID|singleton-methods-Compsolid]] を返します。`explore(ShapeType::COMPSOLID, filter)` のエイリアスです。
+  - この形状に含まれる [[COMPSOLID|singleton-methods-Compsolid]] を返します。`explore(Siren::Shape::COMPSOLID, filter)` のエイリアスです。
 
 * `compounds(filter = nil) -> Array`
-  - この形状に含まれる [[COMPOUND|singleton-methods-Compound]] を返します。`explore(ShapeType::COMPOUND, filter)` のエイリアスです。
+  - この形状に含まれる [[COMPOUND|singleton-methods-Compound]] を返します。`explore(Siren::Shape::COMPOUND, filter)` のエイリアスです。
 
 * `outerwire(tolerance=1.0e-1) -> Shape`
   - シェイプの外周線を取得し、[[Shape|class-Shape]] 型のワイヤーまたはコンパウンドとして返します。 外周線として使われていないエッジは、このメソッドにより取り除かれます。
-  - シェイプが ShapeType::FACE だった場合、第2引数のトレランスは用いられません。 ShapeType::SHELL や SOLID, COMPOUND のような複合サーフェスだった場合にのみ、トレランスの値が作用します。
+  - シェイプが `Siren::ShapeFACE` だった場合、第2引数のトレランスは用いられません。 ShapeType::SHELL や SOLID, COMPOUND のような複合サーフェスだった場合にのみ、トレランスの値が作用します。
 
 * `fix() -> Shape`
   - シェイプの形状を修復して返します。
