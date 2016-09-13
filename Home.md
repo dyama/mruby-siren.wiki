@@ -13,6 +13,6 @@ The following documentation is only Japanese for now. We need translators for En
 ----
 ## Wiki 編集ガイドライン
 
-* モジュール名の `Siren` は省略せず、すべて記述します。
+* 解説や例文中のモジュール名 `Siren` は省略せず、すべて記述します。
   * 正: `Siren::Shape::FACE`
   * 誤: `Shape::FACE`
