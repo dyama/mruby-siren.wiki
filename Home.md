@@ -9,3 +9,8 @@ The following documentation is only Japanese for now. We need translators for En
    * [Windows, Linux でのセットアップ](http://siren.xyz/setup/)
    * [[Mac-OS-X-でのセットアップ]]
 * [[Developper's manual]] … siren 開発者向けマニュアル
+
+----
+## Wiki 編集ガイドライン
+
+* モジュール名の `Siren` は省略せず、すべて記述します。正: `Siren::Shape::FACE` 誤: `Shape::FACE`
