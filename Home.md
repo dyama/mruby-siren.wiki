@@ -2,18 +2,17 @@ The following documentation is only Japanese for now. We need translators for En
 
 今のところ、ドキュメンテーションは日本語のみです。英語に翻訳していただける方を募集しています。
 
-* [Official web page](http://siren.xyz/) … 公式ページ
-  * [Official tutorial](http://siren.xyz/tutorial) … チュートリアル
-* [[Requirements]] … 動作環境
+* [公式 Web ページ](http://siren.xyz/)
+* [[動作環境|Requirements]]
 * セットアップ
    * [Windows, Linux でのセットアップ](http://siren.xyz/setup/)
    * [[Mac-OS-X-でのセットアップ]]
-* [[Tutorial]] … チュートリアル
-* [[Reference manual]] … リファレンス マニュアル
-* [[Example]] … サンプル スクリプト集
+* [[チュートリアル|Tutorial]]
+* [[リファレンス マニュアル|Reference manual]]
+* [[サンプル スクリプト集|Example]]
 * [[FAQ]] … よくある質問と答え
-* [ユーザーフォーラム](http://siren.xyz/forums/forum/siren-users/) … ユーザー同士の掲示板
-* [[Developper's manual]] … siren 開発者向けマニュアル
+* [ユーザーフォーラム](http://siren.xyz/forums/forum/siren-users/)
+* [[siren 開発者向けマニュアル|Developper's manual]]
 
 ## その他の参照情報
 
