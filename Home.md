@@ -6,8 +6,9 @@ The following documentation is only Japanese for now. We need translators for En
   * [ブログ](http://siren.xyz/category/blog/)
 * [[動作環境|Requirements]]
 * セットアップ
-   * [Windows, Linux でのセットアップ](http://siren.xyz/setup/)
-   * [[Mac-OS-X-でのセットアップ]]
+   * [Windows](http://siren.xyz/setup/)
+   * [Linux](http://siren.xyz/setup/)
+   * [[Mac OS X|Mac-OS-X-でのセットアップ]]
 * [[チュートリアル|Tutorial]]
 * [[リファレンス マニュアル|Reference manual]]
 * [[サンプル スクリプト集|Example]]
