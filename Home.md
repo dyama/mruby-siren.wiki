@@ -4,12 +4,13 @@ The following documentation is only Japanese for now. We need translators for En
 
 * [Official web page](http://siren.xyz/) … 公式ページ
   * [Official tutorial](http://siren.xyz/tutorial) … チュートリアル
-* [[Tutorial]] … チュートリアル
-* [[Reference manual]] … リファレンス マニュアル
-* [[Example]] … サンプル スクリプト集
+* [[Requirements]] … 動作環境
 * セットアップ
    * [Windows, Linux でのセットアップ](http://siren.xyz/setup/)
    * [[Mac-OS-X-でのセットアップ]]
+* [[Tutorial]] … チュートリアル
+* [[Reference manual]] … リファレンス マニュアル
+* [[Example]] … サンプル スクリプト集
 * [[Developper's manual]] … siren 開発者向けマニュアル
 
 ## その他の参照情報
