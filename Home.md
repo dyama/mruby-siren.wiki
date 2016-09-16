@@ -3,6 +3,7 @@ The following documentation is only Japanese for now. We need translators for En
 今のところ、ドキュメンテーションは日本語のみです。英語に翻訳していただける方を募集しています。
 
 * [公式 Web ページ](http://siren.xyz/)
+  * [ブログ](http://siren.xyz/category/blog/)
 * [[動作環境|Requirements]]
 * セットアップ
    * [Windows, Linux でのセットアップ](http://siren.xyz/setup/)
