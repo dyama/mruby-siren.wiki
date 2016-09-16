@@ -1,4 +1,5 @@
 The following documentation is only Japanese for now. We need translators for English.
+
 今のところ、ドキュメンテーションは日本語のみです。英語に翻訳していただける方を募集しています。
 
 * [Official web page](http://siren.xyz/) … 公式ページ
@@ -10,6 +11,12 @@ The following documentation is only Japanese for now. We need translators for En
    * [Windows, Linux でのセットアップ](http://siren.xyz/setup/)
    * [[Mac-OS-X-でのセットアップ]]
 * [[Developper's manual]] … siren 開発者向けマニュアル
+
+----
+## その他の参照情報
+
+* mruby
+* Open CASCADE Technology
 
 ----
 ## Wiki 編集ガイドライン
