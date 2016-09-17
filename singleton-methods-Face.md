@@ -15,6 +15,9 @@ FACE には「閉じた WIRE」の外周線を持つ有限曲面と、外周線�
 * `split(wire) -> [face, ...]`
   - 指定された面上線 wire で曲面を分割したものを返します。
 
+* `cut(solid) -> [face, ...]`
+  - 曲面から指定された solid をカットしたものを返します。
+
 * `triangle(liner_deflection, angle) -> Array`
   - 曲面を3角形頂点座標のリストに変換します。
     - liner_deflection : 曲面の歪み量
