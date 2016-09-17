@@ -100,7 +100,7 @@ mruby ディレクトリに移動して、`make` または `ruby minirake` し�
 
 ### 4. デバッグ
 
-C/C++ コード部のデバッグには、GDB を用います。(cgdb も使えます)
+C/C++ コード部のデバッグには、GDB を用います。(cgdb, lldb (mac の標準) も使えます)
 
 ```
 $ gdb bin/mruby
