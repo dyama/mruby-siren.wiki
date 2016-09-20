@@ -5,7 +5,7 @@ The following documentation is only Japanese for now. We need translators for En
 * [公式 Web ページ](http://siren.xyz/)
   * [ブログ](http://siren.xyz/category/blog/)
 * [[動作環境|Requirements]]
-* セットアップ
+* [[セットアップ|Setup]]
    * [Windows](http://siren.xyz/setup/)
    * [Linux](http://siren.xyz/setup/)
    * [[Mac OS X|Mac-OS-X-でのセットアップ]]
