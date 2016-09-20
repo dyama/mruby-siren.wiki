@@ -1,6 +1,6 @@
-The following documentation is only Japanese for now. We need translators for English.
+The following documentations are only Japanese for now. We need translators for English.
 
-今のところ、ドキュメンテーションは日本語のみです。英語に翻訳していただける方を募集しています。
+英語に翻訳していただける方を募集しています。
 
 * [公式 Web ページ](http://siren.xyz/)
   * [ブログ](http://siren.xyz/category/blog/)
