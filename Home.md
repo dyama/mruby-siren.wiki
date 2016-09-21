@@ -4,8 +4,8 @@ The following documentations are only Japanese for now. We need translators for 
 
 * [公式 Web ページ](http://siren.xyz/)
   * [ブログ](http://siren.xyz/category/blog/)
-* [[動作環境|Requirements]]
 * [[セットアップ|Setup]]
+   * [[動作環境|Requirements]]
    * [Windows](http://siren.xyz/setup/)
    * [Linux](http://siren.xyz/setup/)
    * [[Mac OS X|Mac-OS-X-でのセットアップ]]
