@@ -9,10 +9,11 @@ The following documentations are only Japanese for now. We need translators for 
    * [Windows](http://siren.xyz/setup/)
    * [Linux](http://siren.xyz/setup/)
    * [[Mac OS X|Mac-OS-X-でのセットアップ]]
-* [[チュートリアル|Tutorial]]
-* [[リファレンス マニュアル|Reference manual]]
-* [[サンプル スクリプト集|Example]]
-* [[FAQ]] … よくある質問と答え
+* ドキュメント
+  * [[チュートリアル|Tutorial]]
+  * [[リファレンス マニュアル|Reference manual]]
+  * [[サンプル スクリプト集|Example]]
+  * [[FAQ]] … よくある質問と答え
 * [ユーザーフォーラム](http://siren.xyz/forums/forum/siren-users/)
 * [[siren 開発者向けマニュアル|Developper's manual]]
 
