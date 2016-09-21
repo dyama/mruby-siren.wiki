@@ -9,7 +9,7 @@
 お使いの OS のバイナリパッケージ版がない場合や、最新のバージョンを利用したい方はソースコード版の利用をお勧めします。
 ビルド方法
 
-siren は三次元幾何演算ライブラリーの [Open CASCADE Technology])(http://www.opencascade.com/) (OCCT) と組み込みに特化した軽量な Ruby 実装である [mruby](http://www.mruby.org/) を利用しています。 siren をビルドするには、この二つの環境を整える必要があります。次に簡単な手順を示します。
+siren は三次元幾何演算ライブラリーの [Open CASCADE Technology](http://www.opencascade.com/) (OCCT) と組み込みに特化した軽量な Ruby 実装である [mruby](http://www.mruby.org/) を利用しています。 siren をビルドするには、この二つの環境を整える必要があります。次に簡単な手順を示します。
 
 1. OCCT 環境の構築
 
