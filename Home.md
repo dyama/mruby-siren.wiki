@@ -7,7 +7,7 @@ The following documentations are only Japanese for now. We need translators for 
 * [[セットアップ|Setup]]
    * [[動作環境|Requirements]]
    * [[Windows|Setup on Windows]]
-   * [Linux|Setup on Linux]]
+   * [[Linux|Setup on Linux]]
    * [[Mac OS X|Mac-OS-X-でのセットアップ]]
 * ドキュメント
   * [[チュートリアル|Tutorial]]
