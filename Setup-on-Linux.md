@@ -27,7 +27,7 @@ $ ./configure --prefix /opt/occ690 --enable-debug=no --enable-production=yes \
 $ sudo make -j4 install
 ````
 
-上記の例では、automake を用いて /opt/occ690 にビルド・インストールしています。 automake のほか、CMake や XCode(Mac)、Microsoft Visual Studio を用いたビルド方法も準備されています。 詳しくは /tmp/opencascade-6.9.0/dox/dev_guides/building にあるドキュメントを参照してください。
+上記の例では、automake を用いて /opt/occ690 にビルド・インストールしています。 automake のほか、 CMake や XCode(Mac)、 Microsoft Visual Studio を用いたビルド方法も準備されています。 詳しくは /tmp/opencascade-6.9.0/dox/dev_guides/building にあるドキュメントを参照してください。
 
 また、OCCT が参照しているライブラリ等依存関係については、[こちらの記事](http://www.opencascade.com/content/system-requirements)をご覧ください。
 参考までに Debian GNU/Linuxでは、次のライブラリをインストールしました。
@@ -54,7 +54,7 @@ $ git clone https://github.com/mruby/mruby.git
 $ cd mruby
 ````
 
-siren は、mruby の gem として mruby 本体に組み込まれた形になります。その為、mruby をビルドする前に mruby 向けの組み込み gem として登録する必要があります。 mrbgems/default.gembox の Ruby::GemBox.new do |conf| 内に、次の gem 設定を追記してください。
+siren は、mruby の gem として mruby 本体に組み込まれた形になります。その為、mruby をビルドする前に mruby 向けの組み込み gem として登録する必要があります。 mrbgems/default.gembox の `Ruby::GemBox.new do |conf|` 内に、次の gem 設定を追記してください。
 
 ````
 conf.gem :git => "git@github.com:dyama/mruby-siren.git"
