@@ -14,7 +14,6 @@ The following documentations are only Japanese for now. We need translators for 
   * [[リファレンス マニュアル|Reference manual]]
   * [[サンプル スクリプト集|Example]]
   * [[FAQ]] … よくある質問と答え
-* [ユーザーフォーラム](http://siren.xyz/forums/forum/siren-users/)
 * [[siren 開発者向けマニュアル|Developper's manual]]
 
 ## その他の参照情報
