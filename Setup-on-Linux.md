@@ -60,7 +60,7 @@ siren は、mruby の gem として mruby 本体に組み込まれた形にな�
 conf.gem :git => "git@github.com:dyama/mruby-siren.git"
 ````
 
-mruby は軽量化を目標の一つとして開発されているため、基本機能に正規表現ライブラリやファイル操作ライブラリを含みません。必要であれば、こちらの公式リストを参考に gem を設定します。手順は上記と同様です。
+mruby は軽量化を目標の一つとして開発されているため、基本機能に正規表現ライブラリやファイル操作ライブラリを含みません。必要であれば、[こちらの公式リスト](https://github.com/mruby/mruby/wiki/Related-Projects)を参考に gem を設定します。手順は上記と同様です。
 
 gem を追加したら mruby のディレクトリに戻り、次のコマンドでビルドを行います。
 
