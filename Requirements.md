@@ -12,11 +12,14 @@ siren は次の環境で動作します。
 
 ## オペレーティングシステム
 
+動作実績がある OS のリストです。
+
 ### UNIX 互換システム
 
 * Debian GNU/Linux 32ビット および 64ビット
 * Ubuntu 32ビット および 64ビット
 * Linux Mint(LMDE2) 64ビット
+* Mac OS X
 
 ### Microsoft® Windows® システム
 
