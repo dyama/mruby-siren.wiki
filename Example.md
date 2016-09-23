@@ -16,7 +16,7 @@ siren スクリプト: https://github.com/dyama/mruby-siren/blob/master/examples
 
 siren スクリプト: https://github.com/dyama/mruby-siren/blob/master/examples/tree.rb
 
-![](http://siren.xyz/res/tree.png)
+![](http://siren.xyz/wp-content/uploads/2016/09/tree.jpg)
 
 ### IGES 曲線を DXF ポリラインに変換
 
