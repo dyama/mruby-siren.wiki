@@ -7,7 +7,8 @@
 
 siren スクリプト: https://github.com/dyama/mruby-siren/blob/master/examples/fillet-pipe.rb
 
-![](http://siren.xyz/wp-content/uploads/2016/01/siren-piping.png)
+![](http://siren.xyz/wp-content/uploads/2016/09/pipe.jpg)
+
 
 ### フラクタル ツリー
 
