@@ -40,7 +40,7 @@ siren スクリプト: https://github.com/dyama/mruby-siren/blob/master/examples
 
 siren スクリプト: https://github.com/dyama/mruby-siren/blob/master/examples/make-hull.rb
 
-![](http://siren.xyz/res/hullsurf.png)
+![](http://siren.xyz/wp-content/uploads/2016/09/bulkcarrier.jpg)
 
 ### 交線の発生
 
