@@ -17,7 +17,7 @@
   * [[ファイル入出力メソッド]]
   * [[オフセットシェイプ生成メソッド]]
 
-### 基本クラス
+### クラス
 
 * [[Siren::BndBox クラス|class-BndBox]]
 * [[Siren::Curve クラス|class-Curve]]
