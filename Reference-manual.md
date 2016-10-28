@@ -19,7 +19,14 @@
 
 ### クラス
 
-* [[Siren::BndBox クラス|class-BndBox]]
+* [[Siren::Shape クラス|class-Shape]]
+  * [[VERETEX 特異メソッド|singleton-methods-Vertex]]
+  * [[EDGE 特異メソッド|singleton-methods-Edge]]
+  * [[WIRE 特異メソッド|singleton-methods-Wire]]
+  * [[FACE 特異メソッド|singleton-methods-Face]]
+  * [[SHELL 特異メソッド|singleton-methods-Shell]]
+  * [[SOLID 特異メソッド|singleton-methods-Solid]]
+  * [[COMPOUND 特異メソッド|singleton-methods-Compound]]
 * [[Siren::Curve クラス|class-Curve]]
   * [[Siren::Line クラス|class-Line]]
   * [[Siren::Circle クラス|class-Circle]]
@@ -29,14 +36,6 @@
   * [[Siren::BezierCurve クラス|class-BezierCurve]]
   * [[Siren::BSplineCurve クラス|class-BSplineCurve]]
   * [[Siren::OffsetCurve クラス|class-OffsetCurve]]
-* [[Siren::Shape クラス|class-Shape]]
-  * [[VERETEX 特異メソッド|singleton-methods-Vertex]]
-  * [[EDGE 特異メソッド|singleton-methods-Edge]]
-  * [[WIRE 特異メソッド|singleton-methods-Wire]]
-  * [[FACE 特異メソッド|singleton-methods-Face]]
-  * [[SHELL 特異メソッド|singleton-methods-Shell]]
-  * [[SOLID 特異メソッド|singleton-methods-Solid]]
-  * [[COMPOUND 特異メソッド|singleton-methods-Compound]]
 * [[Siren::Surface クラス|class-Surface]]
   * [[Siren::Plane クラス|class-Plane]]
   * [[Siren::Cylinder クラス|class-Cylinder]]
@@ -48,8 +47,9 @@
   * [[Siren::Revolution クラス|class-Revolution]]
   * [[Siren::Extrusion クラス|class-Extrusion]]
   * [[Siren::OffsetSurface クラス|class-OffsetSurface]]
-* [[Siren::Trans クラス|class-Trans]]
 * [[Siren::Vec クラス|class-Vec]]
+* [[Siren::Trans クラス|class-Trans]]
+* [[Siren::BndBox クラス|class-BndBox]]
 
 ### API クラス
 
