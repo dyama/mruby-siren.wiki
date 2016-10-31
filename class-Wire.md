@@ -15,3 +15,6 @@ Siren::Wire とは、複数の Siren::Edge が連結している状態を表す�
 
 * `curves -> Array`
   - Wire に含まれる Edge の Siren::Curve クラスのオブジェクトを配列で返します。
+
+* `length -> Float`
+  - Wire の長さを返します。
