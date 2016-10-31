@@ -183,14 +183,8 @@ elem <=> box
 * `section(other) -> Shape`
   - other との交点または交線を返します。
 
-* `volume -> float`
-  - 形状の容積を返します。
-
 * `cog -> XYZ`
   - 形状の重心位置(Center Of Gravity)を返します。
-
-* `area -> float`
-  - 形状の表面積を返します。
 
 * `common(other) -> Shape | nil`, `fuse(other) -> Shape | nil`, `cut(other) -> Shape | nil`
   - `common` は other との AND 演算を行った結果(重なる部分)を返します。非破壊的です。
