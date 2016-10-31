@@ -25,4 +25,4 @@ The following documentations are only Japanese for now. We need translators for 
 
 * 解説や例文中のモジュール名 `Siren` は省略せず、すべて記述します。
   * 正: `Siren::Face`
-  * 誤: `Shape::Siren::Face`
+  * 誤: `Shape::Face`
