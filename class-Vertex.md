@@ -10,7 +10,7 @@ Siren::Vertex (バーテックス) とは、3次元の点を表わすオブジ�
     xyz -> [x, y, z]
     to_a -> [x, y, z]
 
-VERTEX の3次元座標値を配列として返します。
+Siren::Vertex の3次元座標値を配列として返します。
 
 #### 例)
     point = Siren.vertex [1, 2, 3]

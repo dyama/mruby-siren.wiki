@@ -55,35 +55,35 @@ comp.dump_tree do |depth, shape|
   shape.solid?
 end
 # =>
-# COMPOUND:0xB91E92
-#   COMPOUND:0xB839E2
-#     SOLID:0xB80A52
-#   COMPOUND:0xB83A82
-#     COMPOUND:0xB87E72
-#       SOLID:0xB93982
-#       SOLID:0xB935C2
-#     COMPOUND:0xB8BEC2
-#       SOLID:0xB87F12
-#       SOLID:0xB8BF12
-#   SOLID:0xB83B52
+# Siren::Compound:0xB91E92
+#   Siren::Compound:0xB839E2
+#     Siren::Solid:0xB80A52
+#   Siren::Compound:0xB83A82
+#     Siren::Compound:0xB87E72
+#       Siren::Solid:0xB93982
+#       Siren::Solid:0xB935C2
+#     Siren::Compound:0xB8BEC2
+#       Siren::Solid:0xB87F12
+#       Siren::Solid:0xB8BF12
+#   Siren::Solid:0xB83B52
 
 p comp.to_a
 # =>
 # [
 #   [
-#     #<Shape:0x239cbc0 @type=SOLID>
+#     #<Shape:0x239cbc0 @type=Siren::Solid>
 #   ],
 #   [
 #     [
-#       #<Shape:0x239c9b0 @type=SOLID>,
-#       #<Shape:0x239c980 @type=SOLID>
+#       #<Shape:0x239c9b0 @type=Siren::Solid>,
+#       #<Shape:0x239c980 @type=Siren::Solid>
 #     ],
 #     [
-#       #<Shape:0x239c890 @type=SOLID>,
-#       #<Shape:0x239c860 @type=SOLID>
+#       #<Shape:0x239c890 @type=Siren::Solid>,
+#       #<Shape:0x239c860 @type=Siren::Solid>
 #     ]
 #   ],
-#   #<Shape:0x239ccb0 @type=SOLID>
+#   #<Shape:0x239ccb0 @type=Siren::Solid>
 # ]
 ```
 

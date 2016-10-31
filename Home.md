@@ -24,5 +24,5 @@ The following documentations are only Japanese for now. We need translators for 
 ## Wiki 編集ガイドライン
 
 * 解説や例文中のモジュール名 `Siren` は省略せず、すべて記述します。
-  * 正: `Siren::Shape::FACE`
-  * 誤: `Shape::FACE`
+  * 正: `Siren::Shape::Siren::Face`
+  * 誤: `Shape::Siren::Face`
