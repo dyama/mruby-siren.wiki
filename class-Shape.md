@@ -6,6 +6,8 @@
 
 Siren::Shape クラスには、形状ごとに次の派生クラスがあります。
 
+![shape class](http://siren.xyz/wp-content/uploads/2016/10/shape-class.png)
+
 * [[Siren::Vertexクラス|class-Vertex]]
 * [[Siren::Edgeクラス|class-Edge]]
 * [[Siren::Wireクラス|class-Wire]]
