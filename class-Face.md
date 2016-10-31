@@ -1,10 +1,9 @@
 ## 要約
 
-[[Siren|module-Siren]]::[[Shape|class-Shape]] 型のオブジェクトのうち、[[Siren|module-Siren]]::[[Shape|class-Shape]].shapetype が [[Siren|module-Siren]]::[[Shape|class-Shape]]::FACE のものは、次の特異メソッドを持ちます。FACE とは、平面を含む3次元曲面を表わすオブジェクトです。
+Siren::Fice とは、平面を含む3次元曲面を表わすオブジェクトです。[[Siren::Shape クラス|class-Shape]]の派生クラスです。
+Face には「閉じた Wire」の外周線を持つ有限曲面と、外周線を持たない無限曲面の2つの状態があります。
 
-FACE には「閉じた WIRE」の外周線を持つ有限曲面と、外周線を持たない無限曲面の2つの状態があります。
-
-## 特異メソッド
+## インスタンスメソッド
 
 * `normal -> Vec`
   - uvパラメータにおける法線ベクトルを返します。
