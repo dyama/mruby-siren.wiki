@@ -1,8 +1,8 @@
 ## 要約
 
-[[Siren|module-Siren]]::[[Shape|class-Shape]] 型のオブジェクトのうち、[[Siren|module-Siren]]::[[Shape|class-Shape]].shapetype が [[Siren|module-Siren]]::[[Shape|class-Shape]]::VERETEX のものは、次の特異メソッドを持ちます。VERTEX とは、3次元の点を表わすオブジェクトです。
+Vertex (バーテックス) とは、3次元の点を表わすオブジェクトです。
 
-## 特異メソッド
+## インスタンスメソッド
 
 ----
 ### 3次元座標値を配列で返す
