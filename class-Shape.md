@@ -2,45 +2,17 @@
 
 [[Siren|module-Siren]]::[[Shape|class-Shape]] クラスは siren 上で 3D 形状を表すためのクラスです。すべての 3D 形状は Shape 型で表現されます。 Shape クラスはそれ自体でインスタンスを作成することはできません。 Shape オブジェクトを得るには [[Siren|module Siren]] モジュールの各クラスメソッドにパラメーターを設定して生成する方法と、既存のシェイプを用いて演算結果の形状を生成する方法の二つがあります。
 
-## 特異メソッド
+## 派生クラス
 
-Shape オブジェクトに定義される特異メソッドは、`shapetype` のタイプに依存します。詳しくは次のページを参照してください。
+Siren::Shape クラスには、形状ごとに次の派生クラスがあります。
 
-* [[VERETEX 特異メソッド|singleton-methods-Vertex]]
-* [[EDGE 特異メソッド|singleton-methods-Edge]]
-* [[WIRE 特異メソッド|singleton-methods-Wire]]
-* [[FACE 特異メソッド|singleton-methods-Face]]
-* [[SHELL 特異メソッド|singleton-methods-Shell]]
-* [[SOLID 特異メソッド|singleton-methods-Solid]]
-* [[COMPSOLID 特異メソッド|singleton-methods-Compsolid]]
-* [[COMPOUND 特異メソッド|singleton-methods-Compound]]
-
-## 定数
-
-* VERTEX
-* EDGE
-* WIRE
-* FACE
-* SHELL
-* SOLID
-* COMPSOLID
-* COMPOUND
-
-## クラスメソッド
-----
-### シェイプタイプの文字列を取得する
-
-    typename(type) -> string
-
-シェイプタイプの文字列を取得します。
-
-#### 例)
-
-    mybox = Siren.box [10, 10, 10]
-    p mybox.shapetype # => 2
-    p Shape.typename(mybox.shapetype) # => "SOLID"
-    p Shape.typename(Siren::Shape::FACE)     # => "FACE"
-----
+* [[Siren::Vertexクラス|class-Vertex]]
+* [[Siren::Edgeクラス|class-Edge]]
+* [[Siren::Wireクラス|class-Wire]]
+* [[Siren::Face クラス|class-Face]]
+* [[Siren::Shell クラス|class-Shell]]
+* [[Siren::Solid クラス|class-Solid]]
+* [[Siren::Compound クラス|class-Compound]]
 
 ## インスタンスメソッド
 
@@ -151,13 +123,13 @@ elem <=> box
  => true
 ```
 
-* `explore(ShapeType, filter){ |shape, depth| ... } -> self`
-  - 内包する構成要素を [[ShapeType|module ShapeType]] で指定したタイプに基づき取得します。depth は取得した shape が属する階層を表します。また、filter に ShapeType を指定すると、そのタイプに内包される要素を取得しません。filter および depth は省略可能です。
+* `explore(shape_class, filter){ |shape, depth| ... } -> self`
+  - 内包する構成要素を shape_class で指定したクラスのタイプに基づき取得します。depth は取得した shape が属する階層を表します。また、filter に ShapeType を指定すると、そのタイプに内包される要素を取得しません。filter および depth は省略可能です。
   - 例:
 
 ```
-    box = Sirenbox [5, 2, 2]
-    box.explore(Siren::Shape::FACE) do |face|
+    box = Siren.box [5, 2, 2]
+    box.explore(Siren::Face) do |face|
       p face
     end
 ```
@@ -207,9 +179,6 @@ elem <=> box
 
 * `scale!(op, factor) -> self`
   - 拡大縮小します。破壊的なメソッドです。op には拡大縮小の原点、factor には倍率を指定します。
-
-* `shapetype -> Integer`
-  - タイプを返します。
 
 * `section(other) -> Shape`
   - other との交点または交線を返します。
@@ -285,7 +254,7 @@ elem <=> box
 
 * `outerwire(tolerance=1.0e-1) -> Shape`
   - シェイプの外周線を取得し、[[Shape|class-Shape]] 型のワイヤーまたはコンパウンドとして返します。 外周線として使われていないエッジは、このメソッドにより取り除かれます。
-  - シェイプが `Siren::ShapeFACE` だった場合、第2引数のトレランスは用いられません。 ShapeType::SHELL や SOLID, COMPOUND のような複合サーフェスだった場合にのみ、トレランスの値が作用します。
+  - シェイプが `Siren::Face` だった場合、第2引数のトレランスは用いられません。 Siren::Shell や Solid, Compound のような複合サーフェスだった場合にのみ、トレランスの値が作用します。
 
 * `fix() -> Shape`
   - シェイプの形状を修復して返します。
