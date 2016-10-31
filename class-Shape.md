@@ -202,59 +202,53 @@ elem <=> box
   - この形状に対し [[Shape|class-Shape]] 型の wire を [[Vec|class-Vec]] 型の dir 方向に射影したものを返します。
 
 * `vertex? -> Bool`
-  - この形状が [[VERTEX|singleton-methods-Vertex]] 型の場合、真を返します。
+  - この形状が [[Vertex|class-Vertex]] 型の場合、真を返します。
 
 * `edge? -> Bool`
-  - この形状が [[EDGE|singleton-methods-Edge]] 型の場合、真を返します。
+  - この形状が [[Edge|class-Edge]] 型の場合、真を返します。
 
 * `wire? -> Bool`
-  - この形状が [[WIRE|singleton-methods-Wire]] 型の場合、真を返します。
+  - この形状が [[Wire|class-Wire]] 型の場合、真を返します。
 
 * `face? -> Bool`
-  - この形状が [[FACE|singleton-methods-Face]] 型の場合、真を返します。
+  - この形状が [[Face|class-Face]] 型の場合、真を返します。
 
 * `shell? -> Bool`
-  - この形状が [[SHELL|singleton-methods-Shell]] 型の場合、真を返します。
+  - この形状が [[Shell|class-Shell]] 型の場合、真を返します。
 
 * `solid? -> Bool`
-  - この形状が [[SOLID|singleton-methods-Solid]] 型の場合、真を返します。
-
-* `compsolid? -> Bool`
-  - この形状が [[COMPSOLID|singleton-methods-CompSolid]] 型の場合、真を返します。
+  - この形状が [[Solid|class-Solid]] 型の場合、真を返します。
 
 * `compound? -> Bool`
-  - この形状が [[COMPOUND|singleton-methods-Compound]] 型の場合、真を返します。
+  - この形状が [[Compound|class-Compound]] 型の場合、真を返します。
 
 * `subshapes -> Array`
   - この形状が内包する子要素を配列で返します。
 
 * `vertices(filter = nil) -> Array`
-  - この形状に含まれる [[VERTEX|singleton-methods-Vertex]] を返します。`explore(Siren::Shape::VERTEX, filter)` のエイリアスです。
+  - この形状に含まれる [[Vertex|classs-Vertex]] を返します。`explore(Siren::Vertex, filter)` のエイリアスです。
 
 * `edges(filter = nil) -> Array`
-  - この形状に含まれる [[EDGE|singleton-methods-Edge]] を返します。`explore(Siren::Shape::EDGE, filter)` のエイリアスです。
+  - この形状に含まれる [[Edge|class-Edge]] を返します。`explore(Siren::Edge, filter)` のエイリアスです。
 
 * `wires(filter = nil) -> Array`
-  - この形状に含まれる [[WIRE|singleton-methods-Wire]] を返します。`explore(Siren::Shape::WIRE, filter)` のエイリアスです。
+  - この形状に含まれる [[Wire|class-Wire]] を返します。`explore(Siren::Wire, filter)` のエイリアスです。
 
 * `faces(filter = nil) -> Array`
-  - この形状に含まれる [[FACE|singleton-methods-Face]] を返します。`explore(Siren::Shape::FACE, filter)` のエイリアスです。
+  - この形状に含まれる [[Face|class-Face]] を返します。`explore(Siren::Face, filter)` のエイリアスです。
 
 * `shells(filter = nil) -> Array`
-  - この形状に含まれる [[SHELL|singleton-methods-Shell]] を返します。`explore(Siren::Shape::SHELL, filter)` のエイリアスです。
+  - この形状に含まれる [[Shell|class-Shell]] を返します。`explore(Siren::Shell, filter)` のエイリアスです。
 
 * `solids(filter = nil) -> Array`
-  - この形状に含まれる [[SOLID|singleton-methods-Solid]] を返します。`explore(Siren::Shape::SOLID, filter)` のエイリアスです。
-
-* `compsolids(filter = nil) -> Array`
-  - この形状に含まれる [[COMPSOLID|singleton-methods-Compsolid]] を返します。`explore(Siren::Shape::COMPSOLID, filter)` のエイリアスです。
+  - この形状に含まれる [[Solid|class-Solid]] を返します。`explore(Siren::Solid, filter)` のエイリアスです。
 
 * `compounds(filter = nil) -> Array`
-  - この形状に含まれる [[COMPOUND|singleton-methods-Compound]] を返します。`explore(Siren::Shape::COMPOUND, filter)` のエイリアスです。
+  - この形状に含まれる [[Compound|class-Compound]] を返します。`explore(Siren::Compound, filter)` のエイリアスです。
 
 * `outerwire(tolerance=1.0e-1) -> Shape`
   - シェイプの外周線を取得し、[[Shape|class-Shape]] 型のワイヤーまたはコンパウンドとして返します。 外周線として使われていないエッジは、このメソッドにより取り除かれます。
-  - シェイプが `Siren::Face` だった場合、第2引数のトレランスは用いられません。 Siren::Shell や Solid, Compound のような複合サーフェスだった場合にのみ、トレランスの値が作用します。
+  - シェイプが Siren::Face だった場合、第2引数のトレランスは用いられません。 Siren::Shell や Siren::Solid, Siren::Compound のような複合サーフェスだった場合にのみ、トレランスの値が作用します。
 
 * `fix() -> Shape`
   - シェイプの形状を修復して返します。
