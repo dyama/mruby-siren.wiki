@@ -32,6 +32,7 @@ Siren::Compound オブジェクトに Siren::Shape オブジェクトを追加�
 Siren::Compound オブジェクトに内包される Siren::Shape オブジェクトを削除します。
 
 例)
+
     include Siren
     mybox = box
     mycomp = Compound.new mybox
