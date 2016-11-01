@@ -2,9 +2,17 @@
 
 Siren::Compound とは、すべての Siren::Shape を内包可能なオブジェクトです。[[Siren::Shape クラス|class-Shape]]の派生クラスです。Siren::Shape オブジェクトのグループとして用いることができます。
 
+## 特異メソッド
+
+    new(shape, ...) -> Compound
+    new([shape, ...], ...) -> Compound
+
 ## インスタンスメソッド
 
-メソッドは存在しません。
+    push(shape) -> Compound
+    <<(shape) -> Compound
+
+    delete(shape) -> Compound
 
 ## 補足
 
