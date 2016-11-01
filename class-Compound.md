@@ -10,6 +10,7 @@ Siren::Compound とは、すべての Siren::Shape を内包可能なオブジ�
 Siren::Shape 型のオブジェクトを内包する Siren::Compound オブジェクトを生成します。
 
 例)
+
     include Siren
     c1 = Compound.new box
     c2 = Compound.new box, box
