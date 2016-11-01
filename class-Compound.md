@@ -26,7 +26,17 @@ Siren::Shape 型のオブジェクトを内包する Siren::Compound オブジ�
     push(shape) -> Compound
     <<(shape) -> Compound
 
-Siren::Compound オブジェクトに Siren::Shape オブジェクトを追加します。
+Siren::Compound オブジェクトに Siren::Shape オブジェクトを追加します。 Siren::Compound#new と同様に、Siren::Shape オブジェクトを要素に持つ配列を与えることもできます。
+
+例)
+
+    include Siren
+    mycomp = Compound.new
+    p mycomp.empty? # => true
+    mycomp.push box
+    p mycomp.subshapes.size # => 1
+    mycomp << [box, box, box]
+    p mycomp.subshapes.size # => 4
 
 ----
 
