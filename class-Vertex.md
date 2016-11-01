@@ -9,6 +9,13 @@ Siren::Vertex (バーテックス) とは、3次元の点を表わすオブジ�
 
 Siren::Vertex オブジェクトを生成します。省略した後は `0.0` になります。
 
+例)
+
+    v1 = Siren::Vertex.new
+    v2 = Siren::Vertex.new 1, 0, 2
+    pos = [5, 2, 1.5]
+    v3 = Siren::Vertex.new pos
+
 ## インスタンスメソッド
 
 ----
