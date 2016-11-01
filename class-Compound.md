@@ -1,6 +1,6 @@
 ## 要約
 
-Siren::Compound とは、すべての Siren::Shape を内包可能なオブジェクトです。[[Siren::Shape クラス|class-Shape]]の派生クラスです。Siren::Shape オブジェクトのグループとして用いることができます。
+Siren::Compound とは、すべての Siren::Shape を内包可能なオブジェクトです。[[Siren::Shape クラス|class-Shape]]の派生クラスです。Siren::Shape オブジェクトのグループとして用いることができます。 Compound オブジェクトが内包する要素は、Siren::Shape#subshapes や Siren::Shape#faces といったメソッドで取得することができます。
 
 ## 特異メソッド
 
@@ -42,20 +42,3 @@ Siren::Compound オブジェクトに内包される Siren::Shape オブジェ�
     p mycomp.subshapes.size # => 1
     mycomp.delete mybox
     p mycomp.subshapes.size # => 0
-
-## 補足
-
-### Compound が内包する Shape を取得する
-
-目的に応じ、次のメソッドを利用します。
-
-* [[Siren|module-Siren]]::[[Shape|class-Shape]].subshapes
-* [[Siren|module-Siren]]::[[Shape|class-Shape]].explore
-* [[Siren|module-Siren]]::[[Shape|class-Shape]].compounds
-* [[Siren|module-Siren]]::[[Shape|class-Shape]].compsolids
-* [[Siren|module-Siren]]::[[Shape|class-Shape]].solids
-* [[Siren|module-Siren]]::[[Shape|class-Shape]].shells
-* [[Siren|module-Siren]]::[[Shape|class-Shape]].faces
-* [[Siren|module-Siren]]::[[Shape|class-Shape]].wires
-* [[Siren|module-Siren]]::[[Shape|class-Shape]].edges
-* [[Siren|module-Siren]]::[[Shape|class-Shape]].vertices 
