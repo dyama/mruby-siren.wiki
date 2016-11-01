@@ -54,3 +54,10 @@ Siren::Compound オブジェクトに内包される Siren::Shape オブジェ�
     p mycomp.subshapes.size # => 1
     mycomp.delete mybox
     p mycomp.subshapes.size # => 0
+
+----
+
+    empty? -> true|false
+
+内包する subshapes がない場合、真を返します。 `subshapes.size == 0` と同じです。
+
