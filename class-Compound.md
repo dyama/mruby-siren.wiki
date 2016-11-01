@@ -21,6 +21,8 @@ Siren::Shape 型のオブジェクトを内包する Siren::Compound オブジ�
 
 引数に配列を与えた場合、 `Compound.new` 内部で `Array#flatten` されてから要素が追加されます。そのため、ネストした配列を与えてもすべての要素が Compound オブジェクトに格納されます。
 
+また、引数を与えない場合、空の(要素を持たない) Compound オブジェクトが生成されます。
+
 ## インスタンスメソッド
 
     push(shape) -> Compound
