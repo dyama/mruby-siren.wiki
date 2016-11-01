@@ -19,6 +19,8 @@ Siren::Shape 型のオブジェクトを内包する Siren::Compound オブジ�
     c5 = Compound.new [box, box], box
     c6 = Compound.new [box, box], [box, box]
 
+引数に配列を与えた場合、 `Compound.new` 内部で `Array#flatten` されてから要素が追加されます。そのため、ネストした配列を与えてもすべての要素が Compound オブジェクトに格納されます。
+
 ## インスタンスメソッド
 
     push(shape) -> Compound
