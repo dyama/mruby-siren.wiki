@@ -59,5 +59,5 @@ Siren::Compound オブジェクトに内包される Siren::Shape オブジェ�
 
     empty? -> true|false
 
-内包する subshapes がない場合、真を返します。 `subshapes.size == 0` と同じです。
+内包する要素がない場合、真を返します。 `subshapes.size == 0` と同じです。
 
