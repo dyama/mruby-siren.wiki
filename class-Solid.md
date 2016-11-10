@@ -20,8 +20,8 @@ Siren::Shell オブジェクトより、Siren::Solid オブジェクトを生成
 直方体の Siren::[[Solid|class-Solid]] オブジェクトを生成します。`box` は直方体の大きさ `size` と位置 `pos` を指定して生成します。`box2p` は指定した2つの点 `p1`, `p2` が対角線となるような直方体を生成します。
 
 #### 例)
-    box1 = Siren.box [10, 10, 10]
-    box2 = Siren.box2p [0, 0, 0], [10, 0, 0]
+    box1 = Siren::Solid.box [10, 10, 10]
+    box2 = Siren::Solid.box2p [0, 0, 0], [10, 0, 0]
 
 ----
 ### スフィアを生成する
@@ -31,7 +31,7 @@ Siren::Shell オブジェクトより、Siren::Solid オブジェクトを生成
 半径 `radius` と位置 `pos` を指定して、球状の Siren::[[Solid|class-Solid]] オブジェクトを生成します。
 
 #### 例)
-    earth = Siren.sphere 10
+    earth = Siren::Solid.sphere 10
 
 ----
 ### シリンダーを生成する
@@ -41,7 +41,7 @@ Siren::Shell オブジェクトより、Siren::Solid オブジェクトを生成
 原点 `op`、方向 `dir`、半径 `radius`、高さ `height`、角度(ラジアン値) `angle` を指定して円柱の Siren::[[Solid|class-Solid]] オブジェクトを生成します。
 
 #### 例)
-    mycylinder = Siren.cylinder [0, 0, 0], [0, 0, 1], 10, 10, Math::PI * 2
+    mycylinder = Siren::Solid.cylinder [0, 0, 0], [0, 0, 1], 10, 10, Math::PI * 2
 
 ----
 ### コーンを生成する
@@ -53,7 +53,7 @@ Siren::Shell オブジェクトより、Siren::Solid オブジェクトを生成
 - radius2 … 上辺の半径
 
 #### 例)
-    mycone= Siren.cone [0, 0, 0], [0, 0, 1], 5, 3, 10, Math::PI * 2
+    mycone= Siren::Solid.cone [0, 0, 0], [0, 0, 1], 5, 3, 10, Math::PI * 2
 
 ----
 ### トーラスを生成する
@@ -65,7 +65,7 @@ Siren::Shell オブジェクトより、Siren::Solid オブジェクトを生成
 - radius2 … チューブの半径
 
 #### 例)
-    mytorus= Siren.torus [0, 0, 0], [0, 0, 1], 10, 2.5, Math::PI * 2
+    mytorus= Siren::Solid.torus [0, 0, 0], [0, 0, 1], 10, 2.5, Math::PI * 2
 
 ----
 ### ハーフスペースを生成する
@@ -112,3 +112,6 @@ Siren::Shell オブジェクトより、Siren::Solid オブジェクトを生成
     volume -> Float
 
 Siren::Solid オブジェクトの体積を計算して返します。
+
+#### 例)
+    Siren::Solid.box([1, 2, 3]).new.volume #=> 6
