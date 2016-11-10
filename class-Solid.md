@@ -1,6 +1,6 @@
 ## 特異メソッド
 
-* `make(shell) -> solid`
+* `new(shell) -> solid`
 
   - Siren::Shell のオブジェクトより、Siren::Solid のオブジェクトを生成します。
 
