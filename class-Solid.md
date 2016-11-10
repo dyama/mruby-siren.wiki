@@ -23,6 +23,8 @@ Siren::Shell オブジェクトより、Siren::Solid オブジェクトを生成
     box1 = Siren::Solid.box [10, 10, 10]
     box2 = Siren::Solid.box2p [0, 0, 0], [10, 0, 0]
 
+なお、同名のメソッドが `Siren` モジュールにも別名として定義されているため、クラス名を省略して呼び出すこともできます。
+
 ----
 ### スフィアを生成する
 
@@ -33,6 +35,8 @@ Siren::Shell オブジェクトより、Siren::Solid オブジェクトを生成
 #### 例)
     earth = Siren::Solid.sphere 10
 
+なお、同名のメソッドが `Siren` モジュールにも別名として定義されているため、クラス名を省略して呼び出すこともできます。
+
 ----
 ### シリンダーを生成する
 
@@ -42,6 +46,8 @@ Siren::Shell オブジェクトより、Siren::Solid オブジェクトを生成
 
 #### 例)
     mycylinder = Siren::Solid.cylinder [0, 0, 0], [0, 0, 1], 10, 10, Math::PI * 2
+
+なお、同名のメソッドが `Siren` モジュールにも別名として定義されているため、クラス名を省略して呼び出すこともできます。
 
 ----
 ### コーンを生成する
@@ -55,6 +61,8 @@ Siren::Shell オブジェクトより、Siren::Solid オブジェクトを生成
 #### 例)
     mycone= Siren::Solid.cone [0, 0, 0], [0, 0, 1], 5, 3, 10, Math::PI * 2
 
+なお、同名のメソッドが `Siren` モジュールにも別名として定義されているため、クラス名を省略して呼び出すこともできます。
+
 ----
 ### トーラスを生成する
 
@@ -67,6 +75,8 @@ Siren::Shell オブジェクトより、Siren::Solid オブジェクトを生成
 #### 例)
     mytorus= Siren::Solid.torus [0, 0, 0], [0, 0, 1], 10, 2.5, Math::PI * 2
 
+なお、同名のメソッドが `Siren` モジュールにも別名として定義されているため、クラス名を省略して呼び出すこともできます。
+
 ----
 ### ハーフスペースを生成する
 
@@ -76,8 +86,10 @@ Siren::Shell オブジェクトより、Siren::Solid オブジェクトを生成
 
 #### 例)
     include Siren
-    hs = halfspace infplane(Vec.o, Vec.x), Vec.x
+    hs = Solid.halfspace(Face.infplane(Vec.o, Vec.x), Vec.x)
       # => #<Siren::Solid:0x0000000>
+
+なお、同名のメソッドが `Siren` モジュールにも別名として定義されているため、クラス名を省略して呼び出すこともできます。
 
 ----
 ### プリズムを生成する
