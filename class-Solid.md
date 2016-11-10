@@ -74,6 +74,11 @@ Siren::Shell オブジェクトより、Siren::Solid オブジェクトを生成
 
 ハーフスペース(半空間)と呼ばれる、surf (Siren::FaceまたはSiren::Shell) を境界に持つ特殊な領域の Siren::[[Solid|class-Solid]] オブジェクトを生成します。 第2引数で指定した座標側がソリッドの内側になります。指定した側のソリッドの大きさは無限大になります。指定した surf によって、世界が二分されるイメージです。このメソッドを使って作成したソリッドモデルは、主にブーリアン演算時に cut する際に用います。
 
+#### 例)
+    include Siren
+    hs = halfspace infplane(Vec.o, Vec.x), Vec.x
+      # => #<Siren::Solid:0x0000000>
+
 ----
 ### プリズムを生成する
 
