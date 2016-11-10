@@ -8,7 +8,7 @@ Siren::Solid (ソリッド・立体物)とは、内側と外側の境界を持�
 
     new(shell) -> solid
 
-Siren::Shell のオブジェクトより、Siren::Solid のオブジェクトを生成します。
+Siren::Shell オブジェクトより、Siren::Solid オブジェクトを生成します。
 
 ----
 ### ボックスを生成する
@@ -22,6 +22,7 @@ Siren::Shell のオブジェクトより、Siren::Solid のオブジェクトを
 #### 例)
     box1 = Siren.box [10, 10, 10]
     box2 = Siren.box2p [0, 0, 0], [10, 0, 0]
+
 ----
 ### スフィアを生成する
 
@@ -31,6 +32,7 @@ Siren::Shell のオブジェクトより、Siren::Solid のオブジェクトを
 
 #### 例)
     earth = Siren.sphere 10
+
 ----
 ### シリンダーを生成する
 
@@ -40,6 +42,7 @@ Siren::Shell のオブジェクトより、Siren::Solid のオブジェクトを
 
 #### 例)
     mycylinder = Siren.cylinder [0, 0, 0], [0, 0, 1], 10, 10, Math::PI * 2
+
 ----
 ### コーンを生成する
 
@@ -51,6 +54,7 @@ Siren::Shell のオブジェクトより、Siren::Solid のオブジェクトを
 
 #### 例)
     mycone= Siren.cone [0, 0, 0], [0, 0, 1], 5, 3, 10, Math::PI * 2
+
 ----
 ### トーラスを生成する
 
@@ -62,6 +66,7 @@ Siren::Shell のオブジェクトより、Siren::Solid のオブジェクトを
 
 #### 例)
     mytorus= Siren.torus [0, 0, 0], [0, 0, 1], 10, 2.5, Math::PI * 2
+
 ----
 ### ハーフスペースを生成する
 
@@ -101,5 +106,9 @@ Siren::Shell のオブジェクトより、Siren::Solid のオブジェクトを
 
 ## インスタンスメソッド
 
-* `volume -> Float`
-  - Solid の体積を返します。
+----
+### ソリッドの体積を返す
+
+    volume -> Float
+
+Siren::Solid オブジェクトの体積を計算して返します。
