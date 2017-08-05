@@ -1,10 +1,10 @@
 これは Mac OS X に siren をセットアップする手引です。
 
 # 環境
-- OS 10.11.6
-- Xcode 7.3.1
-- Open CASCADE 7.0.0
-- siren (github 3 Sep. 2016版)
+- OS 10.12.6
+- Xcode 8.3.3
+- Open CASCADE 7.1.0
+- siren (github 3 Aug. 2017版)
 
 # 準備
 - Xcode のインストール: AppStore から
@@ -53,5 +53,5 @@ bin/ 以下にバイナリが生成される。
 # サンプル・テストなど
   
     > bin/mruby build/mrbgems/mruby-siren/examples/tree.rb 
-    > bin/mruby build/mrbgems/mruby-siren/examples/view/brep2js.rb build/mrbgems/mruby-siren/examples/tree.brep 
+    > bin/mruby build/mrbgems/mruby-siren/examples/view/brep2js.rb tree.brep 
     > open build/mrbgems/mruby-siren/examples/view/siren-viewer.html 
